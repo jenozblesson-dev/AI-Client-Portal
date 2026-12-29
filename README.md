@@ -2,6 +2,8 @@
 
 **A client portal for a pensions and investments company. Clients see their money, ask for payments and write to the company. An AI model helps staff to see which messages may be urgent.**
 
+Part of [my portfolio](https://jenozblesson-dev.github.io/#client-portal) of AML and AI projects.
+
 ![The client's home page, with the pension value, an open request, the costs and what to do](screenshots/home-page.png)
 
 > This is a personal project. The company, Fernhaven Wealth, and its staff and clients are made up. The AI makes mistakes, so a person reads every message. It is not financial or legal advice.
