@@ -181,7 +181,7 @@ def add(app, clock, show, person, helping, looks, answers, switches, all_facts, 
         number = secrets.token_hex(16)
         one = answers.is_a_complaint(item, account["name"], about, places, number)
         if one:
-            crm.send("message", one["client"], datetime.fromisoformat(one["at"]), words=one["words"], about=about, to=list(places), item=number)
+            crm.send("message", one["client"], datetime.fromisoformat(one["at"]), words=one["words"], about=about, to=list(places), item=number, again=one["item"])
         return RedirectResponse("/questions", status_code=303)
 
     # Done by the AI

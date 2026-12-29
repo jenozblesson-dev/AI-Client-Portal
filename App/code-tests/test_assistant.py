@@ -1,5 +1,6 @@
 """The assistant and the forms that it fills in, with a pretend model."""
 import json
+import os
 import re
 import tempfile
 import threading
@@ -292,6 +293,7 @@ class AroundTheChoice(PortalTest):
         self.portal.wait(minutes=1)
         self.assertEqual([(one["about"], one["to"], one["at"]) for one in self.portal.crm.contacts], [("Question", ["service"], f"{written:%Y-%m-%dT%H:%M:%S}"), ("Complaint", ["complaints"], f"{written:%Y-%m-%dT%H:%M:%S}")])
         self.assertEqual([(one["about"], one["places"], one["at"]) for one in staff.app.state.answers.for_people()], [("Complaint", ["complaints"], written.isoformat())])
+        self.assertEqual([one["words"] for one in self.portal.arrived["FW1002"]["messages"]].count("I am not satisfied."), 1)  # the client wrote it once
 
 
 class NewAddress(PortalTest):
@@ -418,6 +420,32 @@ class VersionOne(PortalTest):
     def test_danger_in_the_fixed_words_stands_first_without_a_look(self):
         order, listed, crm, looks = self.distressed(None, "I want to die")
         self.assertEqual((order[0], listed[0], crm, looks), ("FW1002", ("FW1002", "Danger"), ["Danger"], 2))
+
+    def test_the_client_reads_the_own_words_once(self):
+        """The sign of the AI sends the words to the CRM a second time. The client must see no trace of it, also when the second one arrives first."""
+        said = "Since my wife died I can't cope, and some days I don't see the point of anything any more."
+        for turned in (False, True):
+            with self.subTest(turned=turned), Portal(passed=lambda job: False, model=PretendModel(looks=lambda text: signs.DANGER_SIGN)) as portal:
+                browser = portal.signed_in("FW1002")
+                before = len(portal.arrived["FW1002"]["messages"])
+                browser.post("/messages", data={"words": said})
+                portal.app.state.assistant.passing.wait_for_the_look()
+                if turned:
+                    first, second = sorted((portal.crm.folder / "portal-inbox").glob("*.json"), key=lambda file: "again" in json.loads(file.read_text(encoding="utf-8")))
+                    os.utime(second, (1, 1))
+                portal.wait(minutes=1)
+                self.assertEqual(sorted(one["about"] for one in portal.crm.contacts), ["Danger", "Needs support"])
+                self.assertEqual(len(portal.crm.alerts), 2)
+                lines = portal.arrived["FW1002"]["messages"]
+                self.assertEqual([one["words"] for one in lines[before:]], [said])
+                self.assertFalse({"item", "again"} & set(lines[-1]))
+                for address in ("/messages", "/"):
+                    self.assertLessEqual(words(browser.get(address)).count(said), 1, address)
+                self.assertIn(said, words(browser.get("/messages")))
+
+    def test_a_second_message_stays_when_the_first_never_came(self):
+        self.portal.crm._message({"client": "FW1002", "at": "2027-01-04T09:00", "words": "Only the second one came.", "about": "Danger", "to": ["clientcare"], "item": "two", "again": "one"})
+        self.assertEqual(self.portal.arrived["FW1002"]["messages"][-1]["words"], "Only the second one came.")
 
     def test_fixed_texts_in_the_record(self):
         with Portal(passed=lambda job: False) as portal:

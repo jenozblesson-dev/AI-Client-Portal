@@ -132,10 +132,10 @@ class Crm:
             return
         self.contacts.append(item | {"reason": "Portal question", "how": "Secure message"})
         self.alerts.append({"client": item["client"], "at": item["at"], "about": item["about"] if item["about"] in ABOUT else "Not sorted", "to": [name for name in item["to"] if name in NAMES] or ["teamleader"]})
-        self._add(item["client"], "client", item["words"])
+        self._add(item["client"], "client", item["words"], item=item["item"], again=item.get("again"))
 
-    def _add(self, client, who, words, writer=None, answers=None):
-        self.clients[client]["messages"].append({"number": self.next, "day": f"{self.clock():%Y-%m-%d}", "from": who, "words": words} | ({"writer": writer, "answers": answers} if writer else {}))
+    def _add(self, client, who, words, writer=None, answers=None, **own):
+        self.clients[client]["messages"].append({"number": self.next, "day": f"{self.clock():%Y-%m-%d}", "from": who, "words": words} | ({"writer": writer, "answers": answers} if writer else {}) | own)
         self.next += 1
 
     def read_updates(self, fetch):
@@ -171,6 +171,8 @@ class Crm:
 
     def part(self, client):
         facts = copy.deepcopy(self.clients[client])
+        there = {one["item"] for one in facts["messages"] if one.get("item")}  # the same words for another team are no second message of the client, whichever came first
+        facts["messages"] = [{name: value for name, value in one.items() if name not in ("item", "again")} for one in facts["messages"] if one.get("again") not in there]
         facts["papers_needed"] = [{"kind": one["kind"], "since": one["since"]} for one in self.needed[client] if one["on_portal"]]
         return {"format": 1, "client": client, "made_at": f"{self.clock():%Y-%m-%dT%H:%M}"} | facts
 

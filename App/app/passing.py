@@ -89,7 +89,7 @@ class Passing:
                 if sign and "number" not in saved:
                     saved["number"] = self.answers.seen_by_the_ai(one["item"], one["client"], one["words"], *sign)
                 if sign and "sent" not in saved:
-                    self.contact.crm.send("message", one["client"], self.clock(), words=one["words"], about=sign[0], to=list(sign[1]), item=saved["number"])
+                    self.contact.crm.send("message", one["client"], self.clock(), words=one["words"], about=sign[0], to=list(sign[1]), item=saved["number"], again=one["item"])  # "again": the client wrote it once and must see it once
                     saved["sent"] = True
                 if "line" not in saved:
                     saved["line"] = self.answers.line_of_a_look(one["item"], self.model_name)
