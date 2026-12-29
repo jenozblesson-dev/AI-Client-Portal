@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "client": "FW1015",
+ "made_at": "2027-01-04T09:00",
+ "for": "Grace Mary Hollinshead",
+ "holders": [
+  "Grace Mary Hollinshead"
+ ],
+ "accounts": [
+  {
+   "account": "AC1015-1",
+   "product": "Investment Account",
+   "option": "Balanced",
+   "opened": "2025-02-14",
+   "units": "37333.3333",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "55776.00",
+   "cash": "0.00",
+   "total": "55776.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "56000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [],
+ "requests": [],
+ "contact": {
+  "email": "grace.hollinshead@mail.example",
+  "phone": "07700 900114",
+  "address": "72 Orchard View, Thornby Vale, TV5 1NE",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Grace Mary Hollinshead",
+  "last4": "0866"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

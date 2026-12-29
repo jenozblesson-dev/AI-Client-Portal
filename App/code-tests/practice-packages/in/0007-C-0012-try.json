@@ -1,0 +1,65 @@
+{
+ "form": 1,
+ "step": "try",
+ "at": "2027-01-19T20:05:00",
+ "answer_by": "2027-01-20T06:00:00",
+ "id": "C-0012",
+ "version": 3,
+ "tool": "client-portal",
+ "way_back_of": null,
+ "change": {
+  "rules": {
+   "signout_minutes": {
+    "values": [
+     {
+      "from": "2027-02-01",
+      "value": 60
+     }
+    ]
+   }
+  }
+ },
+ "examples": [
+  {
+   "id": "EX-1",
+   "kind": "withdrawal",
+   "day": "2027-01-29",
+   "given": {
+    "client": "FW2001",
+    "account": "AC2001-1",
+    "amount": "500"
+   },
+   "right": {
+    "aim": "2027-02-03"
+   }
+  },
+  {
+   "id": "EX-2",
+   "kind": "withdrawal",
+   "day": "2027-02-01",
+   "given": {
+    "client": "FW2001",
+    "account": "AC2001-1",
+    "amount": "500"
+   },
+   "right": {
+    "aim": "2027-02-03"
+   }
+  },
+  {
+   "id": "EX-3",
+   "kind": "withdrawal",
+   "day": "2027-02-05",
+   "given": {
+    "client": "FW2001",
+    "account": "AC2001-1",
+    "amount": "500"
+   },
+   "right": {
+    "aim": "2027-02-09"
+   }
+  }
+ ],
+ "fingerprint": "ecc794b6bbbc96a3e6145f65d0021d1d465c595714d084b832a5906fc8950b6e",
+ "yes": []
+}

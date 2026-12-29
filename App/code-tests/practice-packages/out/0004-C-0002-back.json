@@ -1,0 +1,13 @@
+{
+ "form": 1,
+ "tool": "client-portal",
+ "id": "C-0002",
+ "version": 3,
+ "step": "back",
+ "yes": true,
+ "result": "Went back",
+ "why": "",
+ "at": "2027-01-28T18:30:05",
+ "rules_version": "client-portal-3",
+ "decided_in_between": 1
+}

@@ -1,0 +1,18 @@
+/* Only the staff pages of the client portal. It comes after base.css and staff.css, which are the same in every staff tool and stay as they are. */
+.message{border:1px solid var(--warn);background:var(--warn-soft);border-radius:var(--big);padding:.8rem 1.2rem;font-weight:600}
+.facts{display:grid;grid-template-columns:14rem minmax(0,1fr);margin:0 0 1.2rem;max-width:56rem}.facts dt{font-weight:600}.facts dt,.facts dd{margin:0;padding:.55rem .7rem .55rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.bar{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;margin-bottom:1rem}ul.bar{list-style:none;padding:0}main form{margin-bottom:.8rem}td form{margin:.2rem 0}td form:last-child{margin-bottom:0}form p button{margin:0 .3rem .3rem 0}
+label.tick{display:flex;gap:.6rem;align-items:center;font-weight:400;min-height:2rem}label.tick input{flex:none;width:1.25rem;height:1.25rem;min-height:0;margin:0;accent-color:var(--main)}
+main p{max-width:75ch}td{overflow-wrap:break-word}td:first-child{white-space:nowrap}.n{text-align:right;font-variant-numeric:tabular-nums}ul.bar a:not(.button){display:inline-block;padding:.2rem 0}
+/* "What the client sees": the client's page inside a frame, with the parts that it needs from portal.css */
+.sees{border:1px solid var(--line);border-radius:var(--big);padding:1.6rem 1.8rem}.sees h2:first-child{margin-top:0}.sees section{margin-bottom:1.6rem}
+.sees .top,.sees .money{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1rem 3rem;align-items:start}.sees .three,.sees .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem 3rem;margin-top:1.4rem}
+.worth{font-size:2rem;font-weight:600;margin-bottom:.4rem;overflow-wrap:anywhere}.green .worth{font-size:2.6rem;line-height:1.15}.green h2{margin-top:0}.green :is(input,select,textarea){color:var(--ink)}.green fieldset{border:0;padding:0}.green button:disabled,.green .button{background:#fff;color:var(--main)}
+.step{font-size:1.3rem;font-weight:600}.much{font-size:1.6rem;font-weight:600}.needed{border-left:4px solid var(--main);padding:.1rem 0 .1rem .8rem;font-weight:600}
+.share{display:block;width:100%;height:1.5rem;margin:.2rem 0 .7rem}rect.companies{fill:var(--main)}rect.rest{fill:#8fd0ae}.key,.todo,.talk,.visits{list-style:none;padding:0;margin:0 0 .8rem}
+.key li:before{content:"";display:inline-block;width:.8rem;height:.8rem;margin-right:.45rem;border-radius:.4rem 0 .4rem 0;background:#8fd0ae}.key .companies:before{background:var(--main)}
+.todo li{padding:.6rem 0;border-top:1px solid var(--line)}.todo li:first-child{border:0}.todo p{margin:0;color:var(--soft)}.talk li{border-left:4px solid var(--line);padding:.3rem 0 .3rem 1rem;margin-bottom:1rem}.talk .ours{border-color:var(--main)}.talk p{margin:.2rem 0 0;white-space:pre-line;overflow-wrap:anywhere}
+.write{background:var(--mist);border-radius:var(--big);padding:1.2rem 1.5rem}.sees .small{max-width:34rem;margin-bottom:1rem}.sees .small label:not(.tick) :is(input,select,textarea){display:block;width:100%;margin-top:.25rem;font-weight:400}
+@media(max-width:860px){.sees{padding:1rem}.sees .top,.sees .money{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}.facts dt{border:0;padding-bottom:0}label.tick,ul.bar a{min-height:44px}ul.bar a:not(.button){display:inline-flex;align-items:center}label.tick input{min-height:0}}
+input[type=date]:focus-within,input[type=time]:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+@media(max-width:600px){.stack td{white-space:normal;overflow-wrap:anywhere}.stack .n{text-align:left}}

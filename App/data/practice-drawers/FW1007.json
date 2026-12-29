@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "client": "FW1007",
+ "made_at": "2027-01-04T09:00",
+ "for": "Victor Dresen",
+ "holders": [
+  "Victor Dresen"
+ ],
+ "accounts": [
+  {
+   "account": "AC1007-1",
+   "product": "Personal Pension",
+   "option": "Growth",
+   "opened": "2024-10-10",
+   "units": "22500.0000",
+   "price": "2.0140",
+   "price_day": "2027-01-04",
+   "invested": "45315.00",
+   "cash": "0.00",
+   "total": "45315.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "45000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [],
+ "requests": [],
+ "contact": {
+  "email": "victor.dresen@mail.example",
+  "phone": "07700 900107",
+  "address": "37 Weavers Lane, Stonewick, SV2 6HB",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Victor Dresen",
+  "last4": "7514"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": {
+  "old_enough": false,
+  "can_take_from": "2046-11-27",
+  "first_money_taken_on": null
+ },
+ "checking": []
+}

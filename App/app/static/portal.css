@@ -1,0 +1,58 @@
+/* On top of base.css, which is the same file as in the other apps. The sizes: 14 pixels on a laptop, 15 on a
+   phone. Everything else is a share of it (rem). Nothing here comes from the internet. */
+html{font-size:87.5%}body{font-size:1rem;line-height:1.5}main{padding:1.6rem 1.5rem 3rem;max-width:62rem;margin:0 auto}h1{font-size:1.6rem;margin-bottom:1rem;overflow-wrap:anywhere}h2{font-size:1.2rem;margin:2rem 0 .6rem}
+main .needed{border-left:4px solid var(--main);padding:.1rem 0 .1rem .8rem;font-weight:600}main p{margin-bottom:.9rem;max-width:44rem}a{color:var(--main)}.note{color:var(--soft)}footer{padding:0 1.5rem 1.5rem;color:var(--soft);max-width:62rem;margin:0 auto}
+.skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:.6rem;background:#fff;padding:.5rem 1rem;z-index:9}
+.who{overflow-wrap:anywhere}.tabs{display:flex;flex-wrap:wrap;padding:0 .6rem;background:var(--mist);border-bottom:1px solid var(--line)}
+.tabs a{padding:.75rem .95rem;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}.tabs a:hover{background:#fff}.tabs a[aria-current]{background:#fff;border-color:var(--main);font-weight:600}
+input,select,textarea{border:1px solid var(--edge);border-radius:3px;padding:.45rem .6rem;background:#fff;font:inherit;max-width:100%;min-height:2.55rem}button,.button{min-height:2.55rem;padding:.5rem 1.1rem}
+label{font-weight:600}.small{max-width:34rem;margin-bottom:1.4rem}.small label input,.small label select,.small label textarea{display:block;width:100%;margin-top:.25rem;font-weight:400}
+label.tick{display:flex;gap:.6rem;align-items:center;font-weight:400;min-height:2rem}.small label.tick input{flex:none;display:inline-block;width:1.25rem;height:1.25rem;min-height:0;margin:0;accent-color:var(--main)}
+fieldset{border:1px solid var(--line);margin:0 0 1rem;padding:.6rem 1rem}legend{font-weight:600;padding:0 .3rem}
+table{border-collapse:collapse;margin-bottom:1rem}.list{width:100%}.wide{overflow-x:auto}th,td{text-align:left;vertical-align:top;padding:.6rem .7rem .6rem 0;border-bottom:1px solid var(--line)}
+th{border-bottom:2px solid var(--main)}.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-right:0}td:first-child{white-space:nowrap}
+.message{border-left:5px solid var(--main);background:var(--mist);padding:.8rem 1rem;font-weight:600}
+.soon{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;align-items:center;padding:.8rem 1.5rem;background:var(--mark);border-bottom:1px solid var(--line);position:sticky;top:0}
+.facts{display:grid;grid-template-columns:14rem minmax(0,1fr);margin:1rem 0}.facts dt{font-weight:600}.facts dt,.facts dd{margin:0;padding:.55rem .7rem .55rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.worth{font-size:2rem;font-weight:700;margin-bottom:0;font-variant-numeric:tabular-nums}.step{font-size:1.3rem;font-weight:700;margin-bottom:.4rem}.visits li{padding:.2rem 0}ul.used{list-style:disc;padding-left:1.2rem;margin:0 0 .9rem;max-width:44rem}
+.talk{list-style:none;padding:0;margin:0 0 1rem;max-width:44rem}.talk>li{border-left:4px solid var(--line);padding:.3rem 0 .3rem 1rem;margin-bottom:1rem}.talk .ours{border-color:var(--main)}.talk p{margin:.2rem 0 0;white-space:pre-line;overflow-wrap:anywhere}
+@media(max-width:700px){.facts{grid-template-columns:1fr}.facts dt{border:0;padding-bottom:0}main{padding:1.2rem 1rem 2rem}.tabs{padding:0}.tabs a{padding:.6rem .7rem}footer{padding:0 1rem 1.5rem}
+.list,.list tbody,.list tr,.list td{display:block}.list thead{position:absolute;left:-99rem}.list tr{border-bottom:1px solid var(--line);padding:.5rem 0}
+.list td,.list td.n{display:flex;justify-content:space-between;gap:1rem;border:0;padding:.25rem 0;white-space:normal;text-align:right;overflow-wrap:anywhere}.list td:before{content:attr(data-label);font-weight:600;text-align:left}.list td:empty{display:none}}
+main form+p{margin-top:.8rem}
+@media print{header form,nav,main form,.skip{display:none}}
+ul.bar{list-style:none;padding:0;margin:0 0 1rem}
+.bar{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;margin-bottom:1rem}form p button{margin:0 .3rem .3rem 0}
+button:disabled{background:#fff;border-color:var(--line);color:var(--soft);cursor:not-allowed}.n:not(:last-child){padding-right:1.6rem}
+@media(max-width:700px){.list td:before{flex:none;max-width:45%;overflow-wrap:normal}.list td.n{padding-right:0}}
+.answer{margin:.4rem 0 .6rem}.answer form,.answer .button{margin-top:.6rem}.answer .facts{margin:.4rem 0}.ask textarea{width:100%}
+input[type=date]:focus-within,input[type=time]:focus-within{outline:3px solid var(--focus);outline-offset:2px}.bar li{display:flex}
+h3.topic{font-size:1rem;margin:1.3rem 0 .3rem}ul.topic{list-style:disc;padding-left:1.2rem;max-width:44rem}ul.topic li{padding:.15rem 0}
+@media(max-width:860px){html{font-size:93.75%}input,select,textarea{font-size:max(1rem,16px);min-height:2.95rem}button,.button{min-height:2.95rem}}
+main li>a:only-child:not(.button){display:inline-block;padding:.3rem 0}
+
+/* The clients' pages, "everything at a glance": one green panel in the shape of the leaf in the logo, everything else quiet. */
+header.own{flex-wrap:nowrap;gap:2rem;padding:.9rem max(3rem,calc((100% - 82rem)/2));border-bottom:1px solid var(--line)}.brand{display:flex;gap:.7rem;align-items:center;font-size:1rem;white-space:nowrap}.brand svg{width:2.3rem;height:2.3rem;display:block}
+.own .tabs{flex:1;gap:.3rem;padding:0;background:none;border:0}.own .tabs a{padding:.5rem .95rem;border:0;border-radius:10px;font-weight:500}.own .tabs a:hover,.own .tabs a[aria-current]{background:var(--mist);color:var(--main)}
+.own .tabs b{background:var(--main);color:#fff;border-radius:9px;padding:0 .45rem;font-size:.85rem;margin-left:.35rem}.unseen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.own .who{margin-left:0;color:var(--soft);flex-basis:auto}.own~main,.own~footer{max-width:88rem}.own~main{padding:2rem 3rem 3rem}.own~footer{padding:0 3rem 2rem}
+.own~main button,.own~main .button,.own button{border-radius:10px;font-weight:600}.own~main .button{display:inline-flex;align-items:center}.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:0 3rem;margin-top:1.4rem}.pair section{margin:0 0 1rem}.own~main .facts,.own~main>.wide{max-width:56rem}.own~main :is(input,select,textarea){border-radius:10px}.own~main fieldset{border-radius:14px}.own~main h2{font-size:1.15rem;margin:0 0 .6rem}.own~main h3{font-size:1rem;margin:1.2rem 0 .3rem}
+.own~main p+h2,.own~main .wide+h2,.own~main form+h2,.own~main ul+h2,.own~main dl+h2,.own~main section+h2,.own~main .money+h2{margin-top:2.2rem}
+.green{background:var(--main);color:#fff;border-radius:6.5rem 14px 6.5rem 14px;padding:2.6rem 2.6rem 2.4rem 4.4rem;margin-bottom:1.4rem}.green .note{color:inherit;margin:0}.green .worth{font-size:3.2rem;line-height:1.15;font-weight:600;letter-spacing:-.03em}.green p{margin-bottom:.8rem}
+.green .bar{margin:1.2rem 0}.green a:not(.button){color:#fff}.green .button.light,.green button{background:#fff;color:var(--main);border-color:#fff}.green .button.line{background:none;border-color:#fff}.green :focus-visible{outline-color:#ffd08a}
+.green :is(input,select,textarea){color:var(--ink)}.green .message{color:var(--ink);border:0;border-radius:10px}.green fieldset{border-color:rgba(255,255,255,.55)}.green label.tick input{accent-color:#8fd0ae}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1rem 3.5rem;align-items:center}.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2rem 3.5rem;margin:2rem 0 2.4rem}
+.way{margin:.4rem 0 1rem;padding:0;list-style:none}.way li{position:relative;padding:0 0 1rem 2rem;color:var(--soft)}.way li:before{content:"";position:absolute;left:0;top:.2rem;width:1.1rem;height:1.1rem;border:2px solid var(--edge);border-radius:.6rem 0 .6rem 0;background:#fff}
+.way li:not(:last-child):after{content:"";position:absolute;left:.5rem;top:1.45rem;bottom:-.1rem;width:2px;background:var(--line)}.way .now{color:var(--ink);font-weight:600}.way .now:before,.way .done:before{background:var(--main);border-color:var(--main)}
+.share{display:block;width:100%;height:1.5rem;border-radius:0 0 .75rem 0;margin:.2rem 0 .7rem}rect.companies{fill:var(--main)}rect.rest{fill:#8fd0ae}.key{display:flex;flex-wrap:wrap;gap:.2rem 1.6rem;margin-bottom:.6rem}
+.key li:before{content:"";display:inline-block;width:.8rem;height:.8rem;margin-right:.45rem;border-radius:.4rem 0 .4rem 0;background:#8fd0ae;vertical-align:-1px}.key .companies:before{background:var(--main)}.much{font-size:1.6rem;font-weight:600;line-height:1.3}
+.todo li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem 0;border-top:1px solid var(--line)}.todo li:first-child{border:0;padding-top:0}.todo p{margin:0;color:var(--soft)}.todo .button{flex:none}
+.write{background:var(--mist);border-radius:14px;padding:1.6rem 2rem}.write .small{max-width:none;margin:0 0 .6rem}.write p{max-width:60rem}
+.money{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:2rem 3.5rem;align-items:start}.money .worth{color:var(--main);margin-bottom:.5rem}.money section{margin-bottom:2rem}.take{padding:2.6rem 2.2rem 2.4rem 3rem;max-width:44rem}.take .small{margin:0;max-width:none}.take fieldset{border:0;padding:0}.take legend{padding:0;margin-bottom:.3rem}.side section{border-top:1px solid var(--line);padding-top:1.2rem}.side section:first-child{border:0;padding:0}
+@media(max-width:860px){header.own{padding:.7rem 1.1rem;justify-content:space-between;flex-wrap:wrap}.own .who{display:none}.own~main{padding:1.3rem 1.1rem 2rem}.own~footer{padding:0 1.1rem 6rem}html:has(.own .tabs){scroll-padding:1rem 0 6rem}
+.own .tabs{position:fixed;z-index:5;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-top:1px solid var(--line);padding:.3rem .3rem .5rem}.own .tabs a{min-height:44px;padding:.5rem .1rem;display:flex;align-items:center;justify-content:center;text-align:center}
+.top,.money{grid-template-columns:minmax(0,1fr)}.green{border-radius:4.5rem 14px 4.5rem 14px;padding:2.2rem 1.5rem 2.6rem 2rem}.green .worth{font-size:2.5rem}.write{padding:1.2rem 1.1rem}.three{gap:2rem}}
+
+/* The same as in the staff tools (staff.css): the color of a button under the mouse, and the size of the heading on a phone */
+button:hover,.button:hover{filter:none;background:#174831}button.quiet:hover,.button.quiet:hover,.green button:hover,.green .button.light:hover{background:var(--mist)}.green .button.line:hover{background:var(--mist);color:var(--main)}button:disabled:hover{background:#fff}
+@media(max-width:600px){h1{font-size:1.5rem}}

@@ -1,0 +1,67 @@
+{
+ "format": 1,
+ "client": "FW1004",
+ "made_at": "2027-01-04T09:00",
+ "for": "Owen Prytherch",
+ "holders": [
+  "Owen Prytherch"
+ ],
+ "accounts": [
+  {
+   "account": "AC1004-1",
+   "product": "Investment Account",
+   "option": "Balanced",
+   "opened": "2026-02-19",
+   "units": "66666.6667",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "99600.00",
+   "cash": "0.00",
+   "total": "99600.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "100000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-12-10",
+   "kind": "Withdrawal",
+   "account": "AC1004-1",
+   "amount": "-2000.00",
+   "request": "W017"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W017",
+   "account": "AC1004-1",
+   "asked": "2000.00",
+   "asked_on": "2026-12-03",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-12-10",
+   "paid_on": "2026-12-10",
+   "paid": "2000.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "owen.prytherch@mail.example",
+  "phone": "07700 900104",
+  "address": "22 Orchard View, Thornby Vale, TV5 1NE",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Owen Prytherch",
+  "last4": "3757"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

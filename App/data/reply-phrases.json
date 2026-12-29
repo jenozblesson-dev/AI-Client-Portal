@@ -1,0 +1,31 @@
+{
+ "owner": "mlro",
+ "may_change": "never",
+ "before_the_search": "All white space and every hyphen become one space, every curly apostrophe a straight one. Capital letters do not count.",
+ "phrases": [
+  {
+   "name": "a hold",
+   "pattern": "\\b(on|a|an|the|this|that|any|no|another|under|temporary|short) hold\\b(?! of\\b| music\\b)|\\bholds? (is|was|has|will|stays|remains|ends|on (your|the|this))\\b"
+  },
+  {
+   "name": "something was stopped",
+   "pattern": "\\b(payments?|money|accounts?|withdrawals?|requests?|transfers?|files?|cases?)\\b[^.!?]{0,40}\\b(stopped|blocked|frozen|paused|suspended|restricted|flagged|held (back|up|for|until|while|by|at)|withheld)(?!\\w)|\\b(stopped|blocked|froze|frozen|paused|suspended|restricted|flagged|withheld|held back|held up) (your|the|this|that|all|any)\\b[^.!?]{0,20}\\b(payments?|money|accounts?|withdrawals?|requests?|transfers?|files?|cases?)\\b|\\b(a|the|this|any|no) (stop|block|freeze|restriction|flag|marker?) (on|against|for|is|was|has)\\b|\\bunfreez|\\bunblock"
+  },
+  {
+   "name": "an investigation",
+   "pattern": "\\binvestigat\\w*(?![^.!?]{0,40}\\bcomplaint)(?<!complaint)|\\bfinancial crime\\b|\\bfraud (team|check|department)|\\bcompliance\\b|\\blaunder|\\bsuspect|\\bwatch ?list|\\bterroris"
+  },
+  {
+   "name": "a review of the client",
+   "pattern": "\\b(you|payments?|money|accounts?|withdrawals?|requests?|transfers?|files?|cases?) (are|is|were|was|have been|has been|must be) (still )?(being )?(under review|looked into|looked at|reviewed)\\b|\\breview of (you|your (account|money|payment|file))\\b|\\b(extra|additional|further|special|more|deeper) checks?\\b|\\bchecks? (on|about) you\\b"
+  },
+  {
+   "name": "a reason that we do not tell",
+   "pattern": "\\b(not allowed|not permitted|cannot|can't|can not|may not|must not|unable) (to )?(tell|say|explain|discuss|share|give)\\b[^.!?]{0,25}\\b(why|reason|more|anything)\\b"
+  },
+  {
+   "name": "another team decides",
+   "pattern": "\\b(released?|cleared|clearance|approved again|second approver)\\b(?=[^.!?]{0,60}\\b(team|manager|officer|colleagues?|department)\\b)"
+  }
+ ]
+}

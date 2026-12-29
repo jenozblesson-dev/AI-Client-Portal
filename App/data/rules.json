@@ -1,0 +1,1060 @@
+{
+ "tool": "10 Client portal",
+ "rules_version": 1,
+ "documents": {
+  "05": "7",
+  "06": "4",
+  "07": "6",
+  "11": "4",
+  "13": "8",
+  "14": "3",
+  "15": "4",
+  "18": "6",
+  "19": "6",
+  "22": "1.2"
+ },
+ "rules": {
+  "days_isa": {
+   "what": "Time to pay an ISA withdrawal",
+   "unit": "working days",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 3
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "line": "Pay an ISA withdrawal | 3 working days"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "days_investment": {
+   "what": "Time to pay an Investment Account withdrawal",
+   "unit": "working days",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "line": "Pay an Investment Account withdrawal | 5 working days"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "days_pension": {
+   "what": "Time to pay a pension withdrawal",
+   "unit": "working days",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 10
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "line": "Pay a pension withdrawal | 10 working days"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "days_transfer": {
+   "what": "Time for a pension transfer",
+   "unit": "working days",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 15
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "line": "Transfer a pension in or out | 15 working days"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "days_isa_transfer": {
+   "what": "Time for an ISA transfer",
+   "unit": "working days",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 20
+    }
+   ],
+   "cites": [
+    {
+     "document": "06",
+     "line": "We aim to finish within 20 working days."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "days_reply": {
+   "what": "Time to answer a secure message",
+   "unit": "working days",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 1
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "line": "Reply to an email or secure message | 1 working day"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "days_address": {
+   "what": "Time to change an address",
+   "unit": "working days",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 2
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "line": "Change an address | 2 working days"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "days_complaint": {
+   "what": "Time to acknowledge a complaint",
+   "unit": "working days",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 2
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "line": "Acknowledge a complaint | 2 working days"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "weeks_complaint": {
+   "what": "Time for the final response to a complaint",
+   "unit": "weeks",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 8
+    }
+   ],
+   "cites": [
+    {
+     "document": "13",
+     "line": "Send a written acknowledgement within 2 working days. Say that we are dealing with it and that we will reply in writing within 8 weeks."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "extra_days_bank": {
+   "what": "Wait before a new bank account is used",
+   "unit": "working days",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 3
+    }
+   ],
+   "cites": [
+    {
+     "document": "11",
+     "line": "Wait 3 working days before you pay."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "same_day_charge": {
+   "what": "Charge for a same-day payment",
+   "unit": "pounds",
+   "counts_by": "the day of the payment",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 25
+    }
+   ],
+   "cites": [
+    {
+     "document": "07",
+     "line": "Same-day payment | 25"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "same_day_before": {
+   "what": "A same-day payment must be approved before",
+   "unit": "time of day",
+   "counts_by": "the day of the last approval",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": "13:00"
+    }
+   ],
+   "cites": [
+    {
+     "document": "11",
+     "line": "This works only if the request is approved before 13:00."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "paper_statements": {
+   "what": "Charge for paper statements",
+   "unit": "pounds a year",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 10
+    }
+   ],
+   "cites": [
+    {
+     "document": "07",
+     "line": "Paper statements | 10"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "old_statement": {
+   "what": "Charge for a copy of a statement more than 6 years old",
+   "unit": "pounds",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [
+    {
+     "document": "07",
+     "line": "Copy of an old statement | 5"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "transfer_charge": {
+   "what": "Charge for a transfer in or out",
+   "unit": "pounds",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 0
+    }
+   ],
+   "cites": [
+    {
+     "document": "07",
+     "line": "Transfer in or out | 0"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "withdrawal_charge": {
+   "what": "Charge for a normal withdrawal",
+   "unit": "pounds",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 0
+    }
+   ],
+   "cites": [
+    {
+     "document": "07",
+     "line": "Normal withdrawal | 0"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "yearly_pension_isa": {
+   "what": "Yearly charge, pension and ISA: up to 100,000 pounds, 100,000 to 500,000, above",
+   "unit": "percent",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": [
+      0.45,
+      0.35,
+      0.2
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "07",
+     "line": "First 100,000 | 0 | 100,000 | 0.45% | 0.45% | 0.40%"
+    },
+    {
+     "document": "07",
+     "line": "100,000 to 500,000 | 100,000 | 500,000 | 0.35% | 0.35% | 0.30%"
+    },
+    {
+     "document": "07",
+     "line": "Above 500,000 | 500,000 | No limit | 0.20% | 0.20% | 0.15%"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "yearly_investment": {
+   "what": "Yearly charge, Investment Account: up to 100,000 pounds, 100,000 to 500,000, above",
+   "unit": "percent",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": [
+      0.4,
+      0.3,
+      0.15
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "07",
+     "line": "First 100,000 | 0 | 100,000 | 0.45% | 0.45% | 0.40%"
+    },
+    {
+     "document": "07",
+     "line": "100,000 to 500,000 | 100,000 | 500,000 | 0.35% | 0.35% | 0.30%"
+    },
+    {
+     "document": "07",
+     "line": "Above 500,000 | 500,000 | No limit | 0.20% | 0.20% | 0.15%"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "pension_age": {
+   "what": "Earliest age to take money from a pension",
+   "unit": "years",
+   "counts_by": "the day on which it is checked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 55
+    },
+    {
+     "from": "2028-04-06",
+     "value": 57
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "line": "The earliest age is 55."
+    },
+    {
+     "document": "05",
+     "line": "It rises to 57 on 6 April 2028."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "tax_free_part": {
+   "what": "Part of a pension that can usually be taken tax free",
+   "unit": "percent",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 25
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "line": "Usually up to 25% can be taken tax free."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "tax_free_most": {
+   "what": "Most that one person can take tax free from all pensions",
+   "unit": "pounds",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 268275
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "line": "The most a person can take tax free across all their pensions is normally 268,275 pounds."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "pension_year": {
+   "what": "Yearly allowance for pensions",
+   "unit": "pounds",
+   "counts_by": "the day of the payment in",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 60000
+    },
+    {
+     "from": "2027-04-06",
+     "value": null
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "line": "Yearly allowance, 2026 to 2027 60,000 pounds"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "isa_year": {
+   "what": "Most that can go into all adult ISAs in a tax year",
+   "unit": "pounds",
+   "counts_by": "the day of the payment in",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 20000
+    },
+    {
+     "from": "2027-04-06",
+     "value": null
+    }
+   ],
+   "cites": [
+    {
+     "document": "06",
+     "line": "Most in the 2026 to 2027 tax year, across all adult ISAs 20,000 pounds"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "wishes_check_years": {
+   "what": "How often to look at the wishes form",
+   "unit": "years",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 2
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "line": "Remind clients to check it every 2 years."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "data_request_months": {
+   "what": "Time to answer a request for personal data",
+   "unit": "months",
+   "counts_by": "the day on which the client asked",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": 1
+    }
+   ],
+   "cites": [
+    {
+     "document": "18",
+     "line": "We reply within one month."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "phone_hours": {
+   "what": "When we answer the phone",
+   "unit": "text",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": "Monday to Friday, 08:30 to 17:30"
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "line": "Phone | Monday to Friday, 08:30 to 17:30"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "signout_minutes": {
+   "what": "Sign out after this time without activity",
+   "unit": "minutes",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 10
+    }
+   ],
+   "cites": [
+    {
+     "document": "22",
+     "line": "It signs a client out after 10 minutes without activity."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "page_seconds": {
+   "what": "A page is there within",
+   "unit": "seconds",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 3
+    }
+   ],
+   "cites": [
+    {
+     "document": "22",
+     "line": "Pages load within 3 seconds for 95% of visits."
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "client_phone": {
+   "what": "Our phone number for clients (made up, from the numbers that Ofcom keeps for films)",
+   "unit": "text",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": "0113 496 0440"
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "signout_warning_minutes": {
+   "what": "Warning before the sign-out",
+   "unit": "minutes",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 2
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "code_minutes": {
+   "what": "A code to the phone works for",
+   "unit": "minutes",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 10
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "wrong_tries": {
+   "what": "Wrong tries before a pause",
+   "unit": "tries",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "lock_minutes": {
+   "what": "Length of the pause",
+   "unit": "minutes",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 15
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "password_letters": {
+   "what": "Shortest password",
+   "unit": "characters",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 12
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "phone_changed_days": {
+   "what": "After a new phone number or a reset, a person calls before money goes out",
+   "unit": "days",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 30
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "drawer_old_minutes": {
+   "what": "A client file older than this is not shown",
+   "unit": "minutes",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 10
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "answer_seconds": {
+   "what": "The assistant answers within, or a person gets the question",
+   "unit": "seconds",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 60
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "upload_mb": {
+   "what": "Largest file that a client can send",
+   "unit": "megabytes",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 20
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app. The same as in the CRM",
+   "weaker_when": null
+  },
+  "upload_pages": {
+   "what": "Longest paper that a client can send",
+   "unit": "pages",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app. The same as in the CRM",
+   "weaker_when": null
+  },
+  "second_check_every": {
+   "what": "One answer in this many gets a second check",
+   "unit": "answers",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "signin_list_days": {
+   "what": "How far back the list of sign-ins on \"My details\" goes",
+   "unit": "days",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 90
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "message_letters": {
+   "what": "Longest message that a client can write",
+   "unit": "characters",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 4000
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "company_shares": {
+   "what": "Part in company shares: Steady, Balanced, Growth",
+   "unit": "percent",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": null,
+     "value": [
+      30,
+      60,
+      90
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "line": "Option Share in company shares Made for Steady About 30% Clients close to taking money Balanced About 60% Clients with 5 to 15 years to go Growth About 90% Clients with more than 15 years to go"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "wishes_people": {
+   "what": "Most people that a wishes form can name",
+   "unit": "people",
+   "counts_by": "the day on which the page is shown",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 6
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "door_hold_minutes": {
+   "what": "No job works alone while a change waits for its switch, at most",
+   "unit": "minutes",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 4
+    }
+   ],
+   "cites": [],
+   "decided_in": "Change agent, E11",
+   "weaker_when": null
+  },
+  "paper_look_seconds": {
+   "what": "Longest time to look at a paper that a client sends",
+   "unit": "seconds",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "bank_holidays_england": {
+   "what": "Bank holidays in England and Wales, one list for each year",
+   "unit": "dates",
+   "counts_by": "the day itself",
+   "may_change": "yes",
+   "values": [
+    {
+     "from": "2026-01-01",
+     "value": [
+      "2026-01-01",
+      "2026-04-03",
+      "2026-04-06",
+      "2026-05-04",
+      "2026-05-25",
+      "2026-08-31",
+      "2026-12-25",
+      "2026-12-28"
+     ]
+    },
+    {
+     "from": "2027-01-01",
+     "value": [
+      "2027-01-01",
+      "2027-03-26",
+      "2027-03-29",
+      "2027-05-03",
+      "2027-05-31",
+      "2027-08-30",
+      "2027-12-27",
+      "2027-12-28"
+     ]
+    },
+    {
+     "from": "2028-01-01",
+     "value": [
+      "2028-01-03",
+      "2028-04-14",
+      "2028-04-17",
+      "2028-05-01",
+      "2028-05-29",
+      "2028-08-28",
+      "2028-12-25",
+      "2028-12-26"
+     ]
+    },
+    {
+     "from": "2029-01-01",
+     "value": [
+      "2029-01-01",
+      "2029-03-30",
+      "2029-04-02",
+      "2029-05-07",
+      "2029-05-28",
+      "2029-08-27",
+      "2029-12-25",
+      "2029-12-26"
+     ]
+    },
+    {
+     "from": "2030-01-01",
+     "value": null
+    }
+   ],
+   "cites": [
+    {
+     "document": "https://www.gov.uk/bank-holidays",
+     "section": "England and Wales",
+     "line": "Upcoming bank holidays in England and Wales"
+    }
+   ],
+   "decided_in": null,
+   "weaker_when": null
+  },
+  "paper_read_seconds": {
+   "what": "Longest time that a client waits until a paper was read into a form",
+   "unit": "seconds",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 60
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "applications_an_hour": {
+   "what": "Applications that one browser can send in an hour",
+   "unit": "applications",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 3
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "application_papers_an_hour": {
+   "what": "Papers for applications that one browser can send in an hour",
+   "unit": "papers",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 20
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "application_codes_an_hour": {
+   "what": "Codes for applications that one phone number gets in an hour",
+   "unit": "codes",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "application_minutes": {
+   "what": "An application that nobody works on is forgotten after",
+   "unit": "minutes",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 60
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  },
+  "application_keep_days": {
+   "what": "A person can look how far an application is for",
+   "unit": "days",
+   "counts_by": "not applied to requests",
+   "may_change": "never",
+   "values": [
+    {
+     "from": null,
+     "value": 180
+    }
+   ],
+   "cites": [],
+   "decided_in": "Decision for this app",
+   "weaker_when": null
+  }
+ }
+}

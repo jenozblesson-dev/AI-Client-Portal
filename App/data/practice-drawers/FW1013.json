@@ -1,0 +1,67 @@
+{
+ "format": 1,
+ "client": "FW1013",
+ "made_at": "2027-01-04T09:00",
+ "for": "Peter Wanjala",
+ "holders": [
+  "Peter Wanjala"
+ ],
+ "accounts": [
+  {
+   "account": "AC1013-1",
+   "product": "Investment Account",
+   "option": "Balanced",
+   "opened": "2025-11-04",
+   "units": "103333.3333",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "154380.00",
+   "cash": "0.00",
+   "total": "154380.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "155000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-12-09",
+   "kind": "Withdrawal",
+   "account": "AC1013-1",
+   "amount": "-5000.00",
+   "request": "W016"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W016",
+   "account": "AC1013-1",
+   "asked": "5000.00",
+   "asked_on": "2026-12-02",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-12-09",
+   "paid_on": "2026-12-09",
+   "paid": "5000.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "peter.wanjala@mail.example",
+  "phone": "07700 900113",
+  "address": "15 Sample Road, Nairobi, Kenya",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Peter Wanjala",
+  "last4": "5028"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

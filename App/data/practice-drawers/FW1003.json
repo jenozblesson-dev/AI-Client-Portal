@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "client": "FW1003",
+ "made_at": "2027-01-04T09:00",
+ "for": "Margaret Tilbrook",
+ "holders": [
+  "Margaret Tilbrook"
+ ],
+ "accounts": [
+  {
+   "account": "AC1003-1",
+   "product": "Personal Pension",
+   "option": "Steady",
+   "opened": "2021-06-15",
+   "units": "83332.5000",
+   "price": "1.2024",
+   "price_day": "2027-01-04",
+   "invested": "100199.00",
+   "cash": "0.00",
+   "total": "100199.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "99999.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-12-07",
+   "kind": "Transfer in",
+   "account": "AC1003-1",
+   "amount": "14200.00",
+   "request": null
+  }
+ ],
+ "requests": [],
+ "contact": {
+  "email": "margaret.tilbrook@mail.example",
+  "phone": "07700 900103",
+  "address": "17 Millbrook Close, Marlow Sands, MZ1 4RT",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Margaret Tilbrook",
+  "last4": "5838"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": {
+  "old_enough": true,
+  "can_take_from": "2017-12-02",
+  "first_money_taken_on": null
+ },
+ "checking": []
+}

@@ -1,0 +1,78 @@
+{
+ "format": 1,
+ "client": "FW1001",
+ "made_at": "2027-01-04T09:00",
+ "for": "Harriet Colwell",
+ "holders": [
+  "Harriet Colwell"
+ ],
+ "accounts": [
+  {
+   "account": "AC1001-1",
+   "product": "Personal Pension",
+   "option": "Steady",
+   "opened": "2019-03-11",
+   "units": "53333.3333",
+   "price": "1.2024",
+   "price_day": "2027-01-04",
+   "invested": "64128.00",
+   "cash": "0.00",
+   "total": "64128.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "64000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-12-16",
+   "kind": "Withdrawal",
+   "account": "AC1001-1",
+   "amount": "-2000.00",
+   "request": "W019"
+  },
+  {
+   "day": "2026-12-14",
+   "kind": "Charge: same-day payment",
+   "account": "AC1001-1",
+   "amount": "-25.00",
+   "request": null
+  }
+ ],
+ "requests": [
+  {
+   "number": "W019",
+   "account": "AC1001-1",
+   "asked": "2000.00",
+   "asked_on": "2026-12-14",
+   "same_day": true,
+   "step": "Paid",
+   "aim": "2026-12-30",
+   "paid_on": "2026-12-16",
+   "paid": "2000.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "harriet.colwell@mail.example",
+  "phone": "07700 900101",
+  "address": "7 Larkfield Row, Fernbridge, FB3 2QA",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Harriet Colwell",
+  "last4": "0000"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": {
+  "old_enough": true,
+  "can_take_from": "2026-08-23",
+  "first_money_taken_on": "2026-12-16"
+ },
+ "checking": []
+}

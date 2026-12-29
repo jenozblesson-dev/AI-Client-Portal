@@ -1,0 +1,67 @@
+{
+ "format": 1,
+ "client": "FW1002",
+ "made_at": "2027-01-04T09:00",
+ "for": "Daniel Oduya",
+ "holders": [
+  "Daniel Oduya"
+ ],
+ "accounts": [
+  {
+   "account": "AC1002-1",
+   "product": "Stocks and Shares ISA",
+   "option": "Growth",
+   "opened": "2025-04-08",
+   "units": "10000.0000",
+   "price": "2.0140",
+   "price_day": "2027-01-04",
+   "invested": "20140.00",
+   "cash": "0.00",
+   "total": "20140.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "20000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-12-14",
+   "kind": "Withdrawal",
+   "account": "AC1002-1",
+   "amount": "-1500.00",
+   "request": "W018"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W018",
+   "account": "AC1002-1",
+   "asked": "1500.00",
+   "asked_on": "2026-12-09",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-12-14",
+   "paid_on": "2026-12-14",
+   "paid": "1500.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "daniel.oduya@mail.example",
+  "phone": "07700 900102",
+  "address": "12 Tanner Street, Stonewick, SV2 6HB",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Daniel Oduya",
+  "last4": "7919"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

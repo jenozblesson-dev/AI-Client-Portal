@@ -1,0 +1,38 @@
+{
+ "form": 1,
+ "tool": "client-portal",
+ "id": "C-0011",
+ "version": 1,
+ "step": "try",
+ "yes": true,
+ "result": "Tested",
+ "why": "",
+ "at": "2027-02-09T16:00:05",
+ "tests": {
+  "run": 412,
+  "passed": 412,
+  "failed": 0,
+  "failed_cases": [],
+  "skipped": 4,
+  "skipped_cases": [
+   "needs the AI model: 4 tests"
+  ],
+  "back": true,
+  "run_on": "2027-02-09",
+  "seconds": 95
+ },
+ "examples": {
+  "EX-1": {
+   "passed": true,
+   "got": {
+    "aim": "2027-02-11"
+   }
+  },
+  "EX-2": {
+   "passed": true,
+   "got": {
+    "aim": "2027-02-15"
+   }
+  }
+ }
+}

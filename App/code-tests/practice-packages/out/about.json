@@ -1,0 +1,44 @@
+{
+ "form": 1,
+ "tool": "client-portal",
+ "rules_version": "client-portal-1",
+ "at": "2027-01-19T18:00:00",
+ "takes": [
+  "rules",
+  "texts",
+  "facts",
+  "documents"
+ ],
+ "never": {
+  "rules": [
+   "signout_minutes",
+   "second_check_every"
+  ],
+  "texts": [
+   "no_advice"
+  ]
+ },
+ "examples": {
+  "withdrawal": {
+   "what": "A client asks for money. On which day do we aim to pay?",
+   "given": {
+    "client": "Practice client",
+    "account": "Account",
+    "amount": "Amount in pounds"
+   },
+   "right": {
+    "aim": "The day that the client reads"
+   }
+  },
+  "question": {
+   "what": "A client asks the assistant. What must stand in the answer?",
+   "given": {
+    "client": "Practice client",
+    "question": "The question"
+   },
+   "right": {
+    "must_say": "Words that must be there"
+   }
+  }
+ }
+}

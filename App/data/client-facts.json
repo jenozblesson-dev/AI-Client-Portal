@@ -1,0 +1,446 @@
+[
+ {
+  "id": "CF01",
+  "topic": "Withdrawals",
+  "text": "We aim to pay a withdrawal within {days_isa} working days from an ISA, {days_investment} from an Investment Account and {days_pension} from a pension.",
+  "cites": [
+   {
+    "document": "15",
+    "line": "Pay an ISA withdrawal | 3 working days"
+   },
+   {
+    "document": "15",
+    "line": "Pay an Investment Account withdrawal | 5 working days"
+   },
+   {
+    "document": "15",
+    "line": "Pay a pension withdrawal | 10 working days"
+   }
+  ],
+  "document_owner": "headservice",
+  "approved": []
+ },
+ {
+  "id": "CF02",
+  "topic": "Withdrawals",
+  "text": "A normal withdrawal costs {withdrawal_charge} pounds.",
+  "cites": [
+   {
+    "document": "07",
+    "line": "Normal withdrawal | 0 | Never charged"
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF03",
+  "topic": "Withdrawals",
+  "text": "A same-day payment costs {same_day_charge} pounds. It works only if the request is approved before {same_day_before}.",
+  "cites": [
+   {
+    "document": "11",
+    "line": "A client can pay 25 pounds for a same-day payment. This works only if the request is approved before 13:00."
+   }
+  ],
+  "document_owner": "headservice",
+  "approved": []
+ },
+ {
+  "id": "CF04",
+  "topic": "Withdrawals",
+  "text": "We pay only to a bank account in your own name.",
+  "cites": [
+   {
+    "document": "11",
+    "line": "Check that the bank account is in the client's own name."
+   }
+  ],
+  "document_owner": "headservice",
+  "approved": []
+ },
+ {
+  "id": "CF05",
+  "topic": "Bank account",
+  "text": "A new bank account cannot be added in the portal. We call you back on the number that we hold, and wait {extra_days_bank} working days before we pay to it.",
+  "cites": [
+   {
+    "document": "11",
+    "line": "Call the client back on the phone number we already hold. Never use a number from the request itself."
+   },
+   {
+    "document": "11",
+    "line": "Wait 3 working days before you pay."
+   }
+  ],
+  "document_owner": "headservice",
+  "approved": []
+ },
+ {
+  "id": "CF06",
+  "topic": "Pension",
+  "text": "The earliest age to take money from a pension is {pension_age}. It rises to {pension_age.next} on {pension_age.next_day}.",
+  "cites": [
+   {
+    "document": "05",
+    "line": "The earliest age is 55."
+   },
+   {
+    "document": "05",
+    "line": "It rises to 57 on 6 April 2028."
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF07",
+  "topic": "Pension",
+  "text": "Usually up to {tax_free_part}% can be taken tax free. The most that one person can take tax free from all pensions together is normally {tax_free_most} pounds. The rest is taxed as income.",
+  "cites": [
+   {
+    "document": "05",
+    "line": "Usually up to 25% can be taken tax free."
+   },
+   {
+    "document": "05",
+    "line": "The rest is taxed as income."
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF08",
+  "topic": "Pension",
+  "text": "You can take the whole pension, take smaller amounts, move to a flexible income, or use the money to buy a guaranteed income from another company.",
+  "cites": [
+   {
+    "document": "05",
+    "line": "The client can take the whole pension, take smaller amounts, move to a flexible income, or use the money to buy a guaranteed income from another company."
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF09",
+  "topic": "Pension",
+  "text": "Pension Wise is a free guidance service of the government. We can book it for you before your first withdrawal.",
+  "cites": [
+   {
+    "document": "05",
+    "line": "Before any first withdrawal, tell the client about Pension Wise, the free government guidance service, and offer to book it."
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF10",
+  "topic": "Pension",
+  "text": "The wishes form names the people who should receive the money when you die. Look at it every {wishes_check_years} years.",
+  "cites": [
+   {
+    "document": "05",
+    "line": "We ask each client to name the people who should receive the money."
+   },
+   {
+    "document": "05",
+    "line": "Remind clients to check it every 2 years."
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF11",
+  "topic": "Pension",
+  "text": "The yearly allowance for pensions is {pension_year} pounds, with tax relief and employer payments. It is lower after you take a flexible income, and it can be lower with a very high income.",
+  "cites": [
+   {
+    "document": "05",
+    "line": "Yearly allowance, 2026 to 2027 60,000 pounds, including tax relief and employer payments"
+   },
+   {
+    "document": "05",
+    "line": "Lower allowance after taking flexible income 10,000 pounds"
+   },
+   {
+    "document": "05",
+    "line": "Very high earners may have a lower allowance."
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF12",
+  "topic": "ISA",
+  "text": "You can pay in up to {isa_year} pounds in a tax year, across all your adult ISAs.",
+  "cites": [
+   {
+    "document": "06",
+    "line": "Most in the 2026 to 2027 tax year, across all adult ISAs 20,000 pounds"
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF13",
+  "topic": "ISA",
+  "text": "Our ISA is not flexible. Money that you take out and pay back in counts towards the yearly limit again.",
+  "cites": [
+   {
+    "document": "06",
+    "line": "Our ISA is not flexible."
+   },
+   {
+    "document": "06",
+    "line": "This means that money taken out and paid back in counts towards the yearly limit again."
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF14",
+  "topic": "ISA",
+  "text": "An ISA belongs to one person. A joint ISA is not allowed.",
+  "cites": [
+   {
+    "document": "06",
+    "line": "A joint ISA is not allowed."
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF15",
+  "topic": "ISA",
+  "text": "To move an ISA, use our ISA transfer form. Do not take the money out first, or it loses its ISA protection. We aim to finish within {days_isa_transfer} working days.",
+  "cites": [
+   {
+    "document": "06",
+    "line": "The client must use our ISA transfer form and must not take the money out first."
+   },
+   {
+    "document": "06",
+    "line": "If they do, the money loses its ISA protection."
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF16",
+  "topic": "Transfers",
+  "text": "A transfer in or out costs {transfer_charge} pounds. We aim to finish a pension transfer within {days_transfer} working days of getting the full papers.",
+  "cites": [
+   {
+    "document": "07",
+    "line": "Transfer in or out | 0 | Never charged"
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF17",
+  "topic": "Options",
+  "text": "Steady holds about {company_shares.1}% in company shares, Balanced about {company_shares.2}% and Growth about {company_shares.3}%.",
+  "cites": [
+   {
+    "document": "05",
+    "line": "Option Share in company shares Made for Steady About 30% Clients close to taking money Balanced About 60% Clients with 5 to 15 years to go Growth About 90% Clients with more than 15 years to go"
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF18",
+  "topic": "Options",
+  "text": "The value of investments can go down as well as up. You may get back less than you put in.",
+  "cites": [
+   {
+    "document": "19",
+    "line": "The value of investments can go down as well as up. You may get back less than you put in."
+   }
+  ],
+  "document_owner": "headcompliance",
+  "approved": []
+ },
+ {
+  "id": "CF19",
+  "topic": "Charges",
+  "text": "The yearly charge for a pension or an ISA is {yearly_pension_isa.1}% of the first 100,000 pounds, {yearly_pension_isa.2}% of the part up to 500,000 pounds and {yearly_pension_isa.3}% of the part above. It is taken in 12 monthly parts.",
+  "cites": [
+   {
+    "document": "07",
+    "line": "First 100,000 | 0 | 100,000 | 0.45% | 0.45% | 0.40%"
+   },
+   {
+    "document": "07",
+    "line": "100,000 to 500,000 | 100,000 | 500,000 | 0.35% | 0.35% | 0.30%"
+   },
+   {
+    "document": "07",
+    "line": "Above 500,000 | 500,000 | No limit | 0.20% | 0.20% | 0.15%"
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF20",
+  "topic": "Charges",
+  "text": "The yearly charge for an Investment Account is {yearly_investment.1}% of the first 100,000 pounds, {yearly_investment.2}% of the part up to 500,000 pounds and {yearly_investment.3}% of the part above. It is taken in 12 monthly parts.",
+  "cites": [
+   {
+    "document": "07",
+    "line": "First 100,000 | 0 | 100,000 | 0.45% | 0.45% | 0.40%"
+   },
+   {
+    "document": "07",
+    "line": "100,000 to 500,000 | 100,000 | 500,000 | 0.35% | 0.35% | 0.30%"
+   },
+   {
+    "document": "07",
+    "line": "Above 500,000 | 500,000 | No limit | 0.20% | 0.20% | 0.15%"
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF21",
+  "topic": "Charges",
+  "text": "Paper statements cost {paper_statements} pounds a year. They are free if you need them for accessibility reasons.",
+  "cites": [
+   {
+    "document": "07",
+    "line": "Paper statements | 10 | Each year, unless the client needs them for accessibility reasons. Then they are free"
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF22",
+  "topic": "Charges",
+  "text": "A copy of a statement that is more than 6 years old costs {old_statement} pounds.",
+  "cites": [
+   {
+    "document": "07",
+    "line": "Copy of an old statement | 5 | Each statement more than 6 years old"
+   }
+  ],
+  "document_owner": "headproduct",
+  "approved": []
+ },
+ {
+  "id": "CF23",
+  "topic": "Contact",
+  "text": "You can call us {phone_hours}, on {client_phone}.",
+  "cites": [
+   {
+    "document": "15",
+    "line": "Phone | Monday to Friday, 08:30 to 17:30"
+   }
+  ],
+  "document_owner": "headservice",
+  "approved": []
+ },
+ {
+  "id": "CF24",
+  "topic": "Contact",
+  "text": "We aim to reply to a message within {days_reply} working day, and to change an address within {days_address} working days.",
+  "cites": [
+   {
+    "document": "15",
+    "line": "Reply to an email or secure message | 1 working day"
+   },
+   {
+    "document": "15",
+    "line": "Change an address | 2 working days"
+   }
+  ],
+  "document_owner": "headservice",
+  "approved": []
+ },
+ {
+  "id": "CF25",
+  "topic": "Contact",
+  "text": "We can send letters in large print, braille or audio, and book a sign language interpreter.",
+  "cites": [
+   {
+    "document": "14",
+    "line": "Letters in large print, braille or audio."
+   },
+   {
+    "document": "14",
+    "line": "A sign language interpreter."
+   }
+  ],
+  "document_owner": "headservice",
+  "approved": []
+ },
+ {
+  "id": "CF26",
+  "topic": "Complaints",
+  "text": "We write to you within {days_complaint} working days of your complaint, and give our answer within {weeks_complaint} weeks. If you are still unhappy, you can go to the Financial Ombudsman Service, and with a pension complaint also to the Pensions Ombudsman.",
+  "cites": [
+   {
+    "document": "13",
+    "line": "Send a written acknowledgement within 2 working days. Say that we are dealing with it and that we will reply in writing within 8 weeks."
+   },
+   {
+    "document": "13",
+    "line": "That the client can go to the Financial Ombudsman Service if they are still unhappy."
+   },
+   {
+    "document": "13",
+    "line": "For a pension complaint, also mention the Pensions Ombudsman."
+   }
+  ],
+  "document_owner": "headservice",
+  "approved": []
+ },
+ {
+  "id": "CF27",
+  "topic": "Your data",
+  "text": "You can ask for a copy of the data that we hold about you. There is normally no charge, and we normally reply within {data_request_months} month.",
+  "cites": [
+   {
+    "document": "18",
+    "line": "Anyone can ask for a copy of the data we hold about them."
+   },
+   {
+    "document": "18",
+    "line": "We reply within one month. For a complex request, we can take up to two more months, but we must tell the person within the first month."
+   },
+   {
+    "document": "18",
+    "line": "There is normally no charge."
+   }
+  ],
+  "document_owner": "dpo",
+  "approved": []
+ },
+ {
+  "id": "CF28",
+  "topic": "Your data",
+  "text": "Some of our regular checks are done by a computer. You can always ask for a person to look at a decision.",
+  "cites": [
+   {
+    "document": "18",
+    "line": "A client can ask for a person to look at the decision."
+   }
+  ],
+  "document_owner": "dpo",
+  "approved": []
+ }
+]

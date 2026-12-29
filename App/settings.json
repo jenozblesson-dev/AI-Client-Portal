@@ -1,0 +1,7 @@
+{
+ "test_copy": true,
+ "about": "The AI models of the portal, in Ollama on this laptop. Another one can be tried by changing its name here, and nowhere else. model sorts questions, fills in forms and writes answers. search_model finds client facts by meaning.",
+ "model": "gemma4:e4b",
+ "search_model": "qwen3-embedding:0.6b",
+ "address": "http://127.0.0.1:11434"
+}

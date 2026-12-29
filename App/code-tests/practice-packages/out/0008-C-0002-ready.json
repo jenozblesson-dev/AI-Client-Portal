@@ -1,0 +1,11 @@
+{
+ "form": 1,
+ "tool": "client-portal",
+ "id": "C-0002",
+ "version": 3,
+ "step": "ready",
+ "yes": false,
+ "result": "Refused",
+ "why": "The fingerprint does not fit the package",
+ "at": "2027-01-26T18:30:05"
+}

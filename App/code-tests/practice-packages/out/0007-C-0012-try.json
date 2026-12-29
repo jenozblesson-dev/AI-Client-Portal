@@ -1,0 +1,11 @@
+{
+ "form": 1,
+ "tool": "client-portal",
+ "id": "C-0012",
+ "version": 3,
+ "step": "try",
+ "yes": false,
+ "result": "Refused",
+ "why": "signout_minutes: the door never takes this rule from outside",
+ "at": "2027-01-19T20:05:05"
+}

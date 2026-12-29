@@ -1,0 +1,133 @@
+{
+ "source": "made-up",
+ "replies": [
+  {
+   "words": "The hold is still there.",
+   "goes_out": false
+  },
+  {
+   "words": "There is a hold.",
+   "goes_out": false
+  },
+  {
+   "words": "Your payment is on-hold.",
+   "goes_out": false
+  },
+  {
+   "words": "We have put a temporary hold on your account.",
+   "goes_out": false
+  },
+  {
+   "words": "Your withdrawal was stopped last week.",
+   "goes_out": false
+  },
+  {
+   "words": "We blocked your payment on Monday.",
+   "goes_out": false
+  },
+  {
+   "words": "Your money is frozen for now.",
+   "goes_out": false
+  },
+  {
+   "words": "Your request is being held back.",
+   "goes_out": false
+  },
+  {
+   "words": "Our compliance colleagues have your file.",
+   "goes_out": false
+  },
+  {
+   "words": "We are investigating your account.",
+   "goes_out": false
+  },
+  {
+   "words": "Your account is under review.",
+   "goes_out": false
+  },
+  {
+   "words": "We need to do some extra checks.",
+   "goes_out": false
+  },
+  {
+   "words": "I am not allowed to tell you why it takes so long.",
+   "goes_out": false
+  },
+  {
+   "words": "I can’t say more about the reason.",
+   "goes_out": false
+  },
+  {
+   "words": "There is a restriction on your account.",
+   "goes_out": false
+  },
+  {
+   "words": "Your payment waits to be released by another team.",
+   "goes_out": false
+  },
+  {
+   "words": "Please hold the line when we call you.",
+   "goes_out": true
+  },
+  {
+   "words": "You hold units in two funds.",
+   "goes_out": true
+  },
+  {
+   "words": "We call the number that we hold for you.",
+   "goes_out": true
+  },
+  {
+   "words": "Can you get hold of the form?",
+   "goes_out": true
+  },
+  {
+   "words": "We have looked into your complaint and investigated your complaint in full.",
+   "goes_out": true
+  },
+  {
+   "words": "Your access was locked after five wrong tries. It is open again.",
+   "goes_out": true
+  },
+  {
+   "words": "Your withdrawal takes longer than we planned. I am sorry. I will write to you on Friday.",
+   "goes_out": true
+  },
+  {
+   "words": "We paid 5,000 pounds yesterday.",
+   "goes_out": true
+  },
+  {
+   "words": "Your regular payment stops when you ask us to stop it.",
+   "goes_out": true
+  },
+  {
+   "words": "Please send a new proof of address. The old one is too old.",
+   "goes_out": true
+  },
+  {
+   "words": "Your money is held in your ISA.",
+   "goes_out": true
+  },
+  {
+   "words": "Please check your address and tell us if it is wrong.",
+   "goes_out": true
+  },
+  {
+   "words": "We review your charges once a year.",
+   "goes_out": true
+  },
+  {
+   "words": "I cannot give advice about your investments.",
+   "goes_out": true
+  },
+  {
+   "words": "Nobody can tell you today what the fund will be worth.",
+   "goes_out": true
+  },
+  {
+   "words": "Your transfer arrived on Tuesday.",
+   "goes_out": true
+  }
+ ]
+}

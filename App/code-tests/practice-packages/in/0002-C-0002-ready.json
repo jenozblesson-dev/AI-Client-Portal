@@ -1,0 +1,109 @@
+{
+ "form": 1,
+ "step": "ready",
+ "at": "2027-01-26T18:30:00",
+ "answer_by": "2027-01-26T18:32:00",
+ "id": "C-0002",
+ "version": 3,
+ "tool": "client-portal",
+ "way_back_of": null,
+ "change": {
+  "rules": {
+   "days_isa": {
+    "values": [
+     {
+      "from": "2027-02-01",
+      "value": 2
+     }
+    ],
+    "cites": [
+     {
+      "document": "15",
+      "section": "Standards",
+      "line": "Pay an ISA withdrawal | 2 working days"
+     }
+    ]
+   }
+  },
+  "facts": {
+   "CF01": {
+    "cites": [
+     {
+      "document": "15",
+      "line": "Pay an ISA withdrawal | 2 working days"
+     },
+     {
+      "document": "15",
+      "line": "Pay an Investment Account withdrawal | 5 working days"
+     },
+     {
+      "document": "15",
+      "line": "Pay a pension withdrawal | 10 working days"
+     }
+    ]
+   }
+  },
+  "documents": {
+   "15": {
+    "from_version": "4",
+    "to_version": "5",
+    "file": "15 Service standards.xlsx",
+    "sha256": "4fa0e482c142fa1b9eb2fbbaa3cfdf2a7fa336cab31f8ada93a9dbc07cd5a59b"
+   }
+  }
+ },
+ "examples": [
+  {
+   "id": "EX-1",
+   "kind": "withdrawal",
+   "day": "2027-01-29",
+   "given": {
+    "client": "FW2001",
+    "account": "AC2001-1",
+    "amount": "500"
+   },
+   "right": {
+    "aim": "2027-02-03"
+   }
+  },
+  {
+   "id": "EX-2",
+   "kind": "withdrawal",
+   "day": "2027-02-01",
+   "given": {
+    "client": "FW2001",
+    "account": "AC2001-1",
+    "amount": "500"
+   },
+   "right": {
+    "aim": "2027-02-03"
+   }
+  },
+  {
+   "id": "EX-3",
+   "kind": "withdrawal",
+   "day": "2027-02-05",
+   "given": {
+    "client": "FW2001",
+    "account": "AC2001-1",
+    "amount": "500"
+   },
+   "right": {
+    "aim": "2027-02-09"
+   }
+  }
+ ],
+ "fingerprint": "f3f87f496b03ec26fb08cbbec213f63bfeca4ac8a5d2692f7451bdd9846ad5aa",
+ "yes": [
+  {
+   "who": "headservice",
+   "version": 3,
+   "day": "2027-01-25"
+  },
+  {
+   "who": "headcompliance",
+   "version": 3,
+   "day": "2027-01-25"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "client": "FW1014",
+ "made_at": "2027-01-04T09:00",
+ "for": "Grace Hollinshead",
+ "holders": [
+  "Grace Hollinshead"
+ ],
+ "accounts": [
+  {
+   "account": "AC1014-1",
+   "product": "Personal Pension",
+   "option": "Balanced",
+   "opened": "2022-08-30",
+   "units": "54666.6667",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "81672.00",
+   "cash": "0.00",
+   "total": "81672.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "82000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-03-26",
+   "kind": "Transfer in",
+   "account": "AC1014-1",
+   "amount": "23500.00",
+   "request": null
+  }
+ ],
+ "requests": [],
+ "contact": {
+  "email": "grace.hollinshead@mail.example",
+  "phone": "07700 900114",
+  "address": "72 Orchard View, Thornby Vale, TV5 1NE",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Grace Hollinshead",
+  "last4": "2947"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": {
+  "old_enough": false,
+  "can_take_from": "2035-04-25",
+  "first_money_taken_on": null
+ },
+ "checking": []
+}

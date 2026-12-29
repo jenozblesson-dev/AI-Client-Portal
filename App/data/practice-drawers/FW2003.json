@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "client": "FW2003",
+ "made_at": "2027-01-04T09:00",
+ "for": "Morag Kinloch",
+ "holders": [
+  "Morag Kinloch"
+ ],
+ "accounts": [
+  {
+   "account": "AC2003-1",
+   "product": "Investment Account",
+   "option": "Balanced",
+   "opened": "2021-10-04",
+   "units": "97333.3333",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "145416.00",
+   "cash": "0.00",
+   "total": "145416.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "146000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [],
+ "requests": [
+  {
+   "number": "W020",
+   "account": "AC2003-1",
+   "asked": "30000.00",
+   "asked_on": "2026-12-14",
+   "same_day": false,
+   "step": "Being checked",
+   "aim": "2026-12-21",
+   "paid_on": null,
+   "paid": null,
+   "tax": null,
+   "late": true
+  }
+ ],
+ "contact": {
+  "email": "morag.kinloch@mail.example",
+  "phone": "07700 900137",
+  "address": "31 Millbrook Close, Marlow Sands, MZ1 4RT",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Morag Kinloch",
+  "last4": "7165"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

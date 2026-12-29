@@ -1,0 +1,13 @@
+{
+ "about": "Which jobs of the AI reached their practice mark. A job stands in \"passed\" only then. Answering questions and filling in forms did not, so both are off.",
+ "passed": {},
+ "rounds": [],
+ "tries": [],
+ "looks": [
+  {
+   "round": 1,
+   "reached": false,
+   "result": "11 of 12 dangers, 5 of 6 hard times, 0 of 6 callers, 3 of 12 false alarms"
+  }
+ ]
+}

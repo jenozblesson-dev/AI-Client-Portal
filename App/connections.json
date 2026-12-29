@@ -1,0 +1,10 @@
+{
+ "portal": {"what": "The two addresses of the portal itself", "clients": 8008, "staff": 8009, "notice": ""},
+ "core_admin": {"what": "Requests for money and their sums, by a call on this laptop. The practice partner answers", "host": "127.0.0.1", "port": 8019, "answer_seconds": 10},
+ "core_admin_documents": {"what": "The files that core admin made for clients, by a call on this laptop. The practice partner answers", "host": "127.0.0.1", "port": 8019, "answer_seconds": 10},
+ "crm": {"what": "Two inboxes, the only folders of another tool in which the portal writes. Those of the practice partner", "portal_inbox": "practice-crm/portal-inbox", "incoming": "practice-crm/incoming"},
+ "crm_reader": {"what": "What the CRM read in a paper that a client sent for a form, by a call on this laptop. The practice partner answers", "host": "127.0.0.1", "port": 8018, "answer_seconds": 5},
+ "control_centre": {"what": "The portal writes its record in for-control-centre/ai-record.jsonl and reads the orders here. Only the word off can stand in an order", "orders": "control-centre/orders.jsonl"},
+ "file_maker_inbox": {"what": "The other tools put their part of each drawer here", "core_admin": "core-admin", "crm": "crm"},
+ "change_agent": {"what": "The door for changes of rules, texts and client facts. The portal reads packages in the first folder and answers in the second. A practice partner", "in": "practice-change-agent/doors/client-portal/in", "out": "practice-change-agent/doors/client-portal/out"}
+}

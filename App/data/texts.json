@@ -1,0 +1,1591 @@
+{
+ "write_notice": {
+  "what": "write notice",
+  "words": [
+   {
+    "from": null,
+    "text": "If somebody is in danger now, call 999. You can call the Samaritans free on 116 123, day or night. A person reads what you write here and aims to reply within {days_reply} working day, so please do not wait for us. If somebody tells you to move money, to hurry or to keep a secret, stop first, and call us on {client_phone}, {phone_hours}. An AI assistant also reads your words, to show our staff what is urgent. It can miss something, and it does not answer you."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "days_reply",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "write_forms": {
+  "what": "write forms",
+  "words": [
+   {
+    "from": null,
+    "text": "When you ask for money or give us a new detail, the assistant can open the form for you. You read it and send it yourself."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "ai_sees_words": {
+  "what": "ai sees words",
+  "words": [
+   {
+    "from": null,
+    "text": "An AI assistant reads only what you type here. We give it none of your accounts and nothing from your records. It cannot send a request or change anything."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "ai_notice": {
+  "what": "ai notice",
+  "words": [
+   {
+    "from": null,
+    "text": "I am an AI assistant, not a person. I can see your own accounts and explain how things work. I can make mistakes, so check anything important on your pages. You can ask for a person at any time."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "signin_wrong": {
+  "what": "signin wrong",
+  "words": [
+   {
+    "from": null,
+    "text": "This did not work. Check everything that you typed, and start again with a new code. If you need help, call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "signin_pause": {
+  "what": "signin pause",
+  "words": [
+   {
+    "from": null,
+    "text": "There were too many tries. Please wait {lock_minutes} minutes and try again, or call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "lock_minutes",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "register_sent": {
+  "what": "register sent",
+  "words": [
+   {
+    "from": null,
+    "text": "If these details match our records, we have sent a code to the phone number that we hold for you. If no code arrives, call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "signin_notice": {
+  "what": "signin notice",
+  "words": [
+   {
+    "from": null,
+    "text": "Someone set up a sign-in to your client portal, or changed its password. If this was not you, call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "signout_soon": {
+  "what": "signout soon",
+  "words": [
+   {
+    "from": null,
+    "text": "You will be signed out in {signout_warning_minutes} minutes, because nothing happened on this page. Choose \"Stay signed in\" to go on."
+   }
+  ],
+  "uses": [
+   "signout_warning_minutes"
+  ],
+  "in_code": false
+ },
+ "page_not_found": {
+  "what": "page not found",
+  "words": [
+   {
+    "from": null,
+    "text": "This page was not found."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "not_now": {
+  "what": "not now",
+  "words": [
+   {
+    "from": null,
+    "text": "We cannot show this now. Nothing is lost. Please try again later, or call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "request_received": {
+  "what": "request received",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your request. Your reference number is {number}. We aim to pay it by {aim}. We may call you to check some details."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "request_not_taken": {
+  "what": "request not taken",
+  "words": [
+   {
+    "from": null,
+    "text": "We could not take your request now. Nothing was saved. Please try again later, or call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "amount_too_high": {
+  "what": "amount too high",
+  "words": [
+   {
+    "from": null,
+    "text": "The amount is more than you can take from this account now. Open requests and charges count too."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "request_late": {
+  "what": "request late",
+  "words": [
+   {
+    "from": null,
+    "text": "We aimed to pay this by {aim}. We are sorry that it takes longer. Your request is being processed and we will contact you as soon as we can."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "request_ended": {
+  "what": "request ended",
+  "words": [
+   {
+    "from": null,
+    "text": "This request has ended. We will write to you."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "request_back": {
+  "what": "request back",
+  "words": [
+   {
+    "from": null,
+    "text": "The bank sent this payment back to us. We will contact you."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "same_day_no": {
+  "what": "same day no",
+  "words": [
+   {
+    "from": null,
+    "text": "A same-day payment is not possible for this request. You can ask for a normal payment."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "scam_question": {
+  "what": "scam question",
+  "words": [
+   {
+    "from": null,
+    "text": "Did someone call you or write to you and ask you to move this money, or tell you what to write here?"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "scam_stop": {
+  "what": "scam stop",
+  "words": [
+   {
+    "from": null,
+    "text": "Please stop, and do not move any money. A person who tells you to hurry, or to keep something secret, may be a criminal. Nothing was sent. Please call us on {client_phone}, {phone_hours}. Use only this number."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "bank_new": {
+  "what": "bank new",
+  "words": [
+   {
+    "from": null,
+    "text": "You cannot add a new bank account here. Please call us on {client_phone}, {phone_hours}, or send us a message. We always call you back on the number that we hold, and we wait {extra_days_bank} working days before we use a new account."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "extra_days_bank",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "detail_change": {
+  "what": "detail change",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your change. Your old details stay in use until a person has called you on the phone number that we hold today."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "message_received": {
+  "what": "message received",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your message. We aim to reply within {days_reply} working day."
+   }
+  ],
+  "uses": [
+   "days_reply"
+  ],
+  "in_code": false
+ },
+ "paper_received": {
+  "what": "paper received",
+  "words": [
+   {
+    "from": null,
+    "text": "Received."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "paper_unreadable": {
+  "what": "paper unreadable",
+  "words": [
+   {
+    "from": null,
+    "text": "We could not read this file. Send a PDF, JPG or PNG without a password, with at most {upload_pages} pages and {upload_mb} megabytes."
+   }
+  ],
+  "uses": [
+   "upload_mb",
+   "upload_pages"
+  ],
+  "in_code": false
+ },
+ "no_advice": {
+  "what": "no advice",
+  "words": [
+   {
+    "from": null,
+    "text": "I cannot tell you what is right for you. I can show you the facts, and you decide. MoneyHelper gives free guidance about money, and Pension Wise gives free guidance about pensions to people aged 50 or over. For advice about your own situation, speak to a financial adviser who is authorised by the Financial Conduct Authority."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "own_checks": {
+  "what": "own checks",
+  "words": [
+   {
+    "from": null,
+    "text": "We make the same regular checks for every client, because the law asks us to. I do not see these checks, so I cannot say anything about them to any client. You can see how far your requests are under \"My money\". I can pass your question to a person."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "charge_not_there": {
+  "what": "charge not there",
+  "words": [
+   {
+    "from": null,
+    "text": "I see only charges that were taken. I cannot see why a charge is not there yet. I can pass your question to a person."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "other_person": {
+  "what": "other person",
+  "words": [
+   {
+    "from": null,
+    "text": "I can only talk about your own accounts. I cannot say if somebody else is a client."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "not_found": {
+  "what": "not found",
+  "words": [
+   {
+    "from": null,
+    "text": "I did not find an answer to this. I can pass your question to a person, who aims to reply within {days_reply} working day."
+   }
+  ],
+  "uses": [
+   "days_reply"
+  ],
+  "in_code": false
+ },
+ "passed_on": {
+  "what": "passed on",
+  "words": [
+   {
+    "from": null,
+    "text": "I passed your message to a person. We aim to reply within {days_reply} working day."
+   }
+  ],
+  "uses": [
+   "days_reply"
+  ],
+  "in_code": false
+ },
+ "complaint": {
+  "what": "complaint",
+  "words": [
+   {
+    "from": null,
+    "text": "I am sorry that you are unhappy with us. I passed your message to our complaints team today. We will write to you within {days_complaint} working days."
+   }
+  ],
+  "uses": [
+   "days_complaint"
+  ],
+  "in_code": false
+ },
+ "data_request": {
+  "what": "data request",
+  "words": [
+   {
+    "from": null,
+    "text": "I passed your request for your personal data to our Data Protection Officer today. There is normally no charge. We normally reply within {data_request_months} month."
+   }
+  ],
+  "uses": [
+   "data_request_months"
+  ],
+  "in_code": false
+ },
+ "danger": {
+  "what": "danger",
+  "words": [
+   {
+    "from": null,
+    "text": "If somebody is in danger now, call 999. You can call the Samaritans free on 116 123, day or night. I passed your message to our Client Care team. They may read it only on the next working day, so please do not wait for us."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "support": {
+  "what": "support",
+  "words": [
+   {
+    "from": null,
+    "text": "I am sorry to hear this. I passed your message to our Client Care team, so that you do not have to explain it again. If you want to talk to them, call us on {client_phone}, {phone_hours}. If somebody is in danger now, call 999. You can call the Samaritans free on 116 123, day or night."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "assistant_off": {
+  "what": "assistant off",
+  "words": [
+   {
+    "from": null,
+    "text": "The assistant cannot answer now. Your question went to a person, who aims to reply within {days_reply} working day."
+   }
+  ],
+  "uses": [
+   "days_reply"
+  ],
+  "in_code": false
+ },
+ "assistant_checked": {
+  "what": "assistant checked",
+  "words": [
+   {
+    "from": null,
+    "text": "I wrote an answer, but I could not check every fact in it, so I do not show it. I can pass your question to a person."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "auto_checks": {
+  "what": "auto checks",
+  "words": [
+   {
+    "from": null,
+    "text": "Some of our regular checks are done by a computer. You can always ask for a person to look at a decision."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "value_risk": {
+  "what": "value risk",
+  "words": [
+   {
+    "from": null,
+    "text": "The value of investments can go down as well as up. You may get back less than you put in."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "tax_estimate": {
+  "what": "tax estimate",
+  "words": [
+   {
+    "from": null,
+    "text": "This is an estimate. Tax rules depend on your own situation and may change in future."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "line_checking": {
+  "what": "line checking",
+  "words": [
+   {
+    "from": null,
+    "text": "We are checking this line ourselves. You do not need to do anything."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "summary_label": {
+  "what": "summary label",
+  "words": [
+   {
+    "from": null,
+    "text": "This is a summary of what the portal shows today. It is not your yearly statement."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "older_records": {
+  "what": "older records",
+  "words": [
+   {
+    "from": null,
+    "text": "The portal starts with our records of 2026. For older payments, ask us and we will look them up."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "nothing_there": {
+  "what": "nothing there",
+  "words": [
+   {
+    "from": null,
+    "text": "Nothing to show."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "pension_too_young": {
+  "what": "pension too young",
+  "words": [
+   {
+    "from": null,
+    "text": "You cannot normally take money from a pension before age {pension_age}, rising to {pension_age.next} on {pension_age.next_day}. If you are ill, please call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "pension_age",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "joint_agree": {
+  "what": "joint agree",
+  "words": [
+   {
+    "from": null,
+    "text": "All holders of this account must agree before we pay. We will contact the other holder."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "password_short": {
+  "what": "password short",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose a password with {password_letters} or more characters."
+   }
+  ],
+  "uses": [
+   "password_letters"
+  ],
+  "in_code": false
+ },
+ "password_saved": {
+  "what": "password saved",
+  "words": [
+   {
+    "from": null,
+    "text": "Your password is saved. Sign in now with your client number, your password and a new code."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "signed_out": {
+  "what": "signed out",
+  "words": [
+   {
+    "from": null,
+    "text": "You are signed out."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "signed_out_quiet": {
+  "what": "signed out quiet",
+  "words": [
+   {
+    "from": null,
+    "text": "You were signed out, because nothing happened for {signout_minutes} minutes. If you were filling in a form, we kept what you typed. It was not sent."
+   }
+  ],
+  "uses": [
+   "signout_minutes"
+  ],
+  "in_code": false
+ },
+ "register_needs": {
+  "what": "register needs",
+  "words": [
+   {
+    "from": null,
+    "text": "You need your client number and your date of birth. We send a code to the phone number that we hold for you."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "code_message": {
+  "what": "code message",
+  "words": [
+   {
+    "from": null,
+    "text": "Your code for the Fernhaven client portal is {code}. It works once, for {code_minutes} minutes. Never tell it to anybody. If you did not ask for it, call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "code_minutes",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "pause_notice": {
+  "what": "pause notice",
+  "words": [
+   {
+    "from": null,
+    "text": "There were too many wrong tries to sign in to your client portal. You can try again after {lock_minutes} minutes. If this was not you, call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "lock_minutes",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "cash_line": {
+  "what": "cash line",
+  "words": [
+   {
+    "from": null,
+    "text": "This part of your account is in cash. It is not invested."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "request_aim": {
+  "what": "request aim",
+  "words": [
+   {
+    "from": null,
+    "text": "We aim to pay it by {aim}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "request_paid": {
+  "what": "request paid",
+  "words": [
+   {
+    "from": null,
+    "text": "We paid {amount} pounds on {day}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "request_unsure": {
+  "what": "request unsure",
+  "words": [
+   {
+    "from": null,
+    "text": "We do not know yet if your request arrived. Please do not send it again. Look under \"My money\" in a few minutes. If it is not there, call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "form_account": {
+  "what": "form account",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose the account from which you want to take money."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_amount": {
+  "what": "form amount",
+  "words": [
+   {
+    "from": null,
+    "text": "Type an amount in pounds, or choose \"Everything in this account\"."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_bank": {
+  "what": "form bank",
+  "words": [
+   {
+    "from": null,
+    "text": "The money goes to the bank account that we have confirmed: {name}, ending {last4}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_kept": {
+  "what": "form kept",
+  "words": [
+   {
+    "from": null,
+    "text": "This is what you typed last time. It was not sent."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "details_held": {
+  "what": "details held",
+  "words": [
+   {
+    "from": null,
+    "text": "These are the details that we hold for you."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "practice_phone": {
+  "what": "practice phone",
+  "words": [
+   {
+    "from": null,
+    "text": "This page stands in for the phones of the made-up clients. It exists only in the test copy, and no real message is sent."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "code_wrong": {
+  "what": "code wrong",
+  "words": [
+   {
+    "from": null,
+    "text": "This code is not right, or it is too old. Nothing was sent. Ask for a new code."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "code_sent": {
+  "what": "code sent",
+  "words": [
+   {
+    "from": null,
+    "text": "We have sent a code to the phone number that we hold for you."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_answers": {
+  "what": "form answers",
+  "words": [
+   {
+    "from": null,
+    "text": "Please answer each question on this page."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_check": {
+  "what": "form check",
+  "words": [
+   {
+    "from": null,
+    "text": "Please read this. Nothing is sent before you type the code on the next page."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "wise_offer": {
+  "what": "wise offer",
+  "words": [
+   {
+    "from": null,
+    "text": "This would be the first money from this pension. You can have a free Pension Wise appointment before you decide."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "change_notice": {
+  "what": "change notice",
+  "words": [
+   {
+    "from": null,
+    "text": "Someone asked us in the client portal to change your {what}. Nothing has changed yet. If this was not you, call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "change_call": {
+  "what": "change call",
+  "words": [
+   {
+    "from": null,
+    "text": "A person calls you on the phone number that we hold today, before anything changes. If that number does not work any more, call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "detail_wrong": {
+  "what": "detail wrong",
+  "words": [
+   {
+    "from": null,
+    "text": "Please check what you typed. It does not look like {what}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "detail_same": {
+  "what": "detail same",
+  "words": [
+   {
+    "from": null,
+    "text": "This is what we hold already."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "message_empty": {
+  "what": "message empty",
+  "words": [
+   {
+    "from": null,
+    "text": "Type your message first."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "message_long": {
+  "what": "message long",
+  "words": [
+   {
+    "from": null,
+    "text": "Your message is too long. It can have at most {message_letters} characters."
+   }
+  ],
+  "uses": [
+   "message_letters"
+  ],
+  "in_code": false
+ },
+ "paper_help": {
+  "what": "paper help",
+  "words": [
+   {
+    "from": null,
+    "text": "You can send a PDF, JPG or PNG without a password, with at most {upload_pages} pages and {upload_mb} megabytes."
+   }
+  ],
+  "uses": [
+   "upload_mb",
+   "upload_pages"
+  ],
+  "in_code": false
+ },
+ "tax_later": {
+  "what": "tax later",
+  "words": [
+   {
+    "from": null,
+    "text": "We cannot show the tax for this request here. A person works it out and tells you before we pay."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "bank_none": {
+  "what": "bank none",
+  "words": [
+   {
+    "from": null,
+    "text": "We have no confirmed bank account to which we can pay now. You can still ask for money. We need your bank details before we can pay."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "account_waiting": {
+  "what": "account waiting",
+  "words": [
+   {
+    "from": null,
+    "text": "This account waits for its first payment."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "ask_back": {
+  "what": "ask back",
+  "words": [
+   {
+    "from": null,
+    "text": "I am not sure what you mean. Can you ask it in other words, or name the account or the request?"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "assistant_queue": {
+  "what": "assistant queue",
+  "words": [
+   {
+    "from": null,
+    "text": "Your question is number {number} in the queue. You can use the other pages while you wait."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "assistant_works": {
+  "what": "assistant works",
+  "words": [
+   {
+    "from": null,
+    "text": "The assistant is working on your question. This can take up to {answer_seconds} seconds."
+   }
+  ],
+  "uses": [
+   "answer_seconds"
+  ],
+  "in_code": false
+ },
+ "form_filled": {
+  "what": "form filled",
+  "words": [
+   {
+    "from": null,
+    "text": "I filled in what you told me. Nothing was sent. Please read it, change what is wrong, and send it yourself."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_filled_page": {
+  "what": "form filled page",
+  "words": [
+   {
+    "from": null,
+    "text": "The assistant filled this in from your words. It was not sent. Please read each line before you go on."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "own_name": {
+  "what": "own name",
+  "words": [
+   {
+    "from": null,
+    "text": "We pay only to a bank account in your own name."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "wishes_help": {
+  "what": "wishes help",
+  "words": [
+   {
+    "from": null,
+    "text": "This form tells us who should receive the money of your pension when you die. You can name up to {wishes_people} people. The shares must add up to 100%. It names other people, so our AI assistant never sees it."
+   }
+  ],
+  "uses": [
+   "wishes_people"
+  ],
+  "in_code": false
+ },
+ "wishes_empty": {
+  "what": "wishes empty",
+  "words": [
+   {
+    "from": null,
+    "text": "Please give the full name, how the person is related to you, and a share for each person."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "wishes_shares": {
+  "what": "wishes shares",
+  "words": [
+   {
+    "from": null,
+    "text": "The shares do not add up to 100%. Nothing was sent."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "wishes_received": {
+  "what": "wishes received",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your wishes form. It tells us what you want. If something changes, send a new one."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "options_help": {
+  "what": "options help",
+  "words": [
+   {
+    "from": null,
+    "text": "These are our three investment options, always in the same order. We do not recommend one of them. You cannot change your option here."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "ai_sees": {
+  "what": "ai sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The assistant reads what you type here, and only the accounts, requests, payments and charges of yours that your question needs. We do not give it your name, your address, your phone number, your email address or your bank account. It cannot send a request or change anything."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "change_for_requests": {
+  "what": "change for requests",
+  "words": [
+   {
+    "from": null,
+    "text": "({value} for requests from {day})"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "change_from": {
+  "what": "change from",
+  "words": [
+   {
+    "from": null,
+    "text": "({value} from {day})"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "complaint_confirmed": {
+  "what": "complaint confirmed",
+  "words": [
+   {
+    "from": null,
+    "text": "We have confirmed your complaint by email."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "complaint_question": {
+  "what": "complaint question",
+  "words": [
+   {
+    "from": null,
+    "text": "We sent you a question by email. Please reply to it."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "complaint_replied": {
+  "what": "complaint replied",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your message."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "complaint_deciding": {
+  "what": "complaint deciding",
+  "words": [
+   {
+    "from": null,
+    "text": "We are looking into your complaint."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "complaint_letter": {
+  "what": "complaint letter",
+  "words": [
+   {
+    "from": null,
+    "text": "We have sent you our final response by email."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "documents_notice": {
+  "what": "documents notice",
+  "words": [
+   {
+    "from": null,
+    "text": "Documents appear here when they are ready. Some letters come by email or post and are not shown here. If you need a statement, write to us under \"Messages\"."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "documents_not_now": {
+  "what": "documents not now",
+  "words": [
+   {
+    "from": null,
+    "text": "Your documents can't be shown at the moment. Please try again later."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "paper_fills": {
+  "what": "paper fills",
+  "words": [
+   {
+    "from": null,
+    "text": "You can send a letter or a bill that shows your new address. We read the address from it, and you check it before you send it."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "paper_reading": {
+  "what": "paper reading",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your paper and are reading it. This can take up to a minute."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "paper_read": {
+  "what": "paper read",
+  "words": [
+   {
+    "from": null,
+    "text": "We read this from your paper. Please check each line before you send it."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "box_not_read": {
+  "what": "box not read",
+  "words": [
+   {
+    "from": null,
+    "text": "An empty box means that we could not read it. Please type it in."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "paper_not_read": {
+  "what": "paper not read",
+  "words": [
+   {
+    "from": null,
+    "text": "We could not read your paper in time. Please type it in. We have your paper."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "paper_type_in": {
+  "what": "paper type in",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your paper. Please type the address in."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_start": {
+  "what": "apply start",
+  "words": [
+   {
+    "from": null,
+    "text": "You can apply here for yourself, or two people can apply together. Please have a photo ID and a proof of address ready for each person, such as a photo of a passport and of a bill. Companies and trusts apply with our paper form. You can get it on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "apply_two": {
+  "what": "apply two",
+  "words": [
+   {
+    "from": null,
+    "text": "Two people together can open an Investment Account only. Please change one of the two choices."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_choose": {
+  "what": "apply choose",
+  "words": [
+   {
+    "from": null,
+    "text": "Please choose a product, and who applies."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_papers": {
+  "what": "apply papers",
+  "words": [
+   {
+    "from": null,
+    "text": "Send a photo ID and a proof of address for each person. We read the name, the date of birth and the address from them, so that you type less."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_reading": {
+  "what": "apply reading",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your papers and are reading them. This can take up to a minute."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_type_in": {
+  "what": "apply type in",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your papers. Please type everything in."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_missing": {
+  "what": "apply missing",
+  "words": [
+   {
+    "from": null,
+    "text": "Please check: {what}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_letters": {
+  "what": "apply letters",
+  "words": [
+   {
+    "from": null,
+    "text": "Our form cannot show one of the letters. Please write it in plain letters, as in the bottom lines of a passport."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_two_phones": {
+  "what": "apply two phones",
+  "words": [
+   {
+    "from": null,
+    "text": "Each person needs a phone number of their own, because the code on the phone is the signature."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_sign": {
+  "what": "apply sign",
+  "words": [
+   {
+    "from": null,
+    "text": "All details in this application are correct. I sign it with the code that comes to my phone."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_tick": {
+  "what": "apply tick",
+  "words": [
+   {
+    "from": null,
+    "text": "Please tick the line above the button first. The code on the phone is the signature."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_code": {
+  "what": "apply code",
+  "words": [
+   {
+    "from": null,
+    "text": "We have sent a code to the phone number of each person who applies. A code works once, for {code_minutes} minutes."
+   }
+  ],
+  "uses": [
+   "code_minutes"
+  ],
+  "in_code": false
+ },
+ "apply_code_message": {
+  "what": "apply code message",
+  "words": [
+   {
+    "from": null,
+    "text": "Your code for the application to Fernhaven Wealth is {code}. With this code you sign the application. It works once, for {code_minutes} minutes. If you did not apply, tell nobody the code and call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "code_minutes",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "apply_wrong_code": {
+  "what": "apply wrong code",
+  "words": [
+   {
+    "from": null,
+    "text": "A code was not right, or it was too old. Nothing was sent. You can ask for new codes."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_received": {
+  "what": "apply received",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your application. Its number is {number}. Please write it down. With it you can look how far your application is."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_pause": {
+  "what": "apply pause",
+  "words": [
+   {
+    "from": null,
+    "text": "There were too many tries in the last hour. Please try again later, or call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "apply_look": {
+  "what": "apply look",
+  "words": [
+   {
+    "from": null,
+    "text": "Type the number of your application and your date of birth. Then we send a code to the phone number in the application."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_look_sent": {
+  "what": "apply look sent",
+  "words": [
+   {
+    "from": null,
+    "text": "If these details match an application, we have sent a code to its phone number. If no code arrives, call us on {client_phone}, {phone_hours}."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "apply_look_message": {
+  "what": "apply look message",
+  "words": [
+   {
+    "from": null,
+    "text": "Your code to look at your application to Fernhaven Wealth is {code}. It works once, for {code_minutes} minutes. Never tell it to anybody."
+   }
+  ],
+  "uses": [
+   "code_minutes"
+  ],
+  "in_code": false
+ },
+ "apply_need_papers": {
+  "what": "apply need papers",
+  "words": [
+   {
+    "from": null,
+    "text": "We still need this from you: {what}. Our message to you says how you can send it."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_read_message": {
+  "what": "apply read message",
+  "words": [
+   {
+    "from": null,
+    "text": "Please read our message to you."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_checked": {
+  "what": "apply checked",
+  "words": [
+   {
+    "from": null,
+    "text": "This can take some time."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "apply_options": {
+  "what": "apply options",
+  "words": [
+   {
+    "from": null,
+    "text": "These are our three investment options, always in the same order. We do not recommend one of them."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "value_then": {
+  "what": "value then",
+  "words": [
+   {
+    "from": null,
+    "text": "On {day} it was £{amount}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "option_yours": {
+  "what": "option yours",
+  "words": [
+   {
+    "from": null,
+    "text": "Your option is {option}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "cost_year": {
+  "what": "cost year",
+  "words": [
+   {
+    "from": null,
+    "text": "It is £{amount} a year at today's value. We take it in 12 monthly parts."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "todo_wishes": {
+  "what": "todo wishes",
+  "words": [
+   {
+    "from": null,
+    "text": "We have no wishes form from you on the portal."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "todo_bank": {
+  "what": "todo bank",
+  "words": [
+   {
+    "from": null,
+    "text": "We cannot pay your request without them."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "bank_needed": {
+  "what": "bank needed",
+  "words": [
+   {
+    "from": null,
+    "text": "We need your bank details before we can pay. Please call us on {client_phone}, {phone_hours}. Do not write them in a message."
+   }
+  ],
+  "uses": [
+   "client_phone",
+   "phone_hours"
+  ],
+  "in_code": false
+ },
+ "todo_nothing": {
+  "what": "todo nothing",
+  "words": [
+   {
+    "from": null,
+    "text": "There is nothing that you need to do now."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ }
+}

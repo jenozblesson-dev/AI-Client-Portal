@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "client": "FW1017",
+ "made_at": "2027-01-04T09:00",
+ "for": "Colin Strathdee",
+ "holders": [
+  "Colin Strathdee"
+ ],
+ "accounts": [
+  {
+   "account": "AC1017-1",
+   "product": "Investment Account",
+   "option": "Balanced",
+   "opened": "2026-05-21",
+   "units": "340000.0000",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "507960.00",
+   "cash": "0.00",
+   "total": "507960.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "510000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [],
+ "requests": [],
+ "contact": {
+  "email": "colin.strathdee@mail.example",
+  "phone": "07700 900117",
+  "address": "82 Beacon Hill, Fernbridge, FB3 2QA",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Colin Strathdee",
+  "last4": "8785"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

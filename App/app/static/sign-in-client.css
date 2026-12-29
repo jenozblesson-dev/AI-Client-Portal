@@ -1,0 +1,11 @@
+/* Only for the clients' pages: the links and the telephone number under the green box. sign-in.css is the file that all tools share, so it stays as it is. */
+.side{width:24rem;max-width:100%}.leaf p:not(.wrong){margin:0 0 1rem}.leaf input[type=date]:focus-within{outline:3px solid #ffd08a;outline-offset:2px}
+.below{padding:1.2rem 2.2rem 0;color:var(--ink)}.below p{margin:0 0 .7rem}.below a{color:var(--main);font-weight:600}
+@media(max-width:860px){.side{width:100%;max-width:22rem;margin:0 auto}.below{padding:1.2rem 1.7rem 0}.below a{display:inline-block;padding:.3rem 0}}
+/* The first page: what the portal is for, beside the box. The pale F moves behind the box, so that no words stand on its edge. */
+.first{grid-template-columns:minmax(0,1fr) 25rem;gap:4rem;justify-content:stretch;padding:1rem 11vw 1rem 12vw}.back:has(~.first) svg{left:auto;right:-9vw;top:-10vh}
+.hello{max-width:31rem}.hello h2{font-size:2.5rem;line-height:1.15;letter-spacing:-.025em;color:var(--main);margin:0 0 1.6rem;font-weight:600;text-wrap:balance}.hello p{margin:0}.hello p:not(.ways){margin-top:1.4rem}
+.hello a{color:var(--main)}.hello .ways{display:flex;flex-wrap:wrap;gap:.7rem}.ways a{display:inline-flex;align-items:center;min-height:2.55rem;padding:.4rem 1.2rem;border:1px solid var(--main);border-radius:10px;background:#fff;font-weight:600;text-decoration:none}.ways a:hover{background:var(--mist)}.hello a:focus-visible,.below a:focus-visible{outline-color:#b45309}
+.first .leaf{width:100%}.leaf p.new:not(.wrong){margin:1.1rem 0 0;text-align:center}.leaf .new a{color:#fff}
+@media(max-width:860px){.first{grid-template-columns:minmax(0,1fr);gap:1.6rem;padding:1rem 1.1rem 1.5rem;align-content:start}.back:has(~.first) svg{left:28vw;right:auto;top:8.5rem;height:35rem}.hello{display:contents}.hello h2{font-size:1.6rem;margin:0}
+.first .leaf{order:1;max-width:none}.hello p{order:2}.hello p:not(.ways){margin:0}.ways a{min-height:44px;flex:1;justify-content:center}.leaf .new a{display:inline-block;padding:.3rem 0}}

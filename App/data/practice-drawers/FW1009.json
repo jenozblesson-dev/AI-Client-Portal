@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "client": "FW1009",
+ "made_at": "2027-01-04T09:00",
+ "for": "Alastair Penhallow",
+ "holders": [
+  "Alastair Penhallow"
+ ],
+ "accounts": [
+  {
+   "account": "AC1009-1",
+   "product": "Personal Pension",
+   "option": "Steady",
+   "opened": "2020-01-22",
+   "units": "258333.3333",
+   "price": "1.2024",
+   "price_day": "2027-01-04",
+   "invested": "310620.00",
+   "cash": "0.00",
+   "total": "310620.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "310000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [],
+ "requests": [],
+ "contact": {
+  "email": "alastair.penhallow@mail.example",
+  "phone": "07700 900109",
+  "address": "47 Harbour Walk, Thornby Vale, TV5 1NE",
+  "address_changed_on": "2026-10-06"
+ },
+ "bank": {
+  "name": "Alastair Penhallow",
+  "last4": "3352"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": {
+  "old_enough": true,
+  "can_take_from": "2014-07-06",
+  "first_money_taken_on": null
+ },
+ "checking": []
+}

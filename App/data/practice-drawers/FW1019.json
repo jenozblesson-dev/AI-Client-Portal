@@ -1,0 +1,68 @@
+{
+ "format": 1,
+ "client": "FW1019",
+ "made_at": "2027-01-04T09:00",
+ "for": "Bryn Rothwell",
+ "holders": [
+  "Bryn Rothwell",
+  "Elsa Rothwell"
+ ],
+ "accounts": [
+  {
+   "account": "AC1019-1",
+   "product": "Investment Account",
+   "option": "Growth",
+   "opened": "2024-10-01",
+   "units": "44000.0000",
+   "price": "2.0140",
+   "price_day": "2027-01-04",
+   "invested": "88616.00",
+   "cash": "0.00",
+   "total": "88616.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "88000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-12-10",
+   "kind": "Withdrawal",
+   "account": "AC1019-1",
+   "amount": "-3500.00",
+   "request": "W013"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W013",
+   "account": "AC1019-1",
+   "asked": "3500.00",
+   "asked_on": "2026-11-30",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-12-07",
+   "paid_on": "2026-12-10",
+   "paid": "3500.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "bryn.rothwell@mail.example",
+  "phone": "07700 900119",
+  "address": "92 Priory Gardens, Marlow Sands, MZ1 4RT",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Bryn and Elsa Rothwell",
+  "last4": "4623"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

@@ -1,0 +1,68 @@
+{
+ "format": 1,
+ "client": "FW2004",
+ "made_at": "2027-01-04T09:00",
+ "for": "Ewa Zielony",
+ "holders": [
+  "Tomasz Zielony",
+  "Ewa Zielony"
+ ],
+ "accounts": [
+  {
+   "account": "AC2004-1",
+   "product": "Investment Account",
+   "option": "Balanced",
+   "opened": "2022-09-20",
+   "units": "48333.3333",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "72210.00",
+   "cash": "0.00",
+   "total": "72210.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "72500.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-06-30",
+   "kind": "Withdrawal",
+   "account": "AC2004-1",
+   "amount": "-2750.00",
+   "request": "W003"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W003",
+   "account": "AC2004-1",
+   "asked": "2750.00",
+   "asked_on": "2026-06-24",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-07-01",
+   "paid_on": "2026-06-30",
+   "paid": "2750.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "ewa.zielony@mail.example",
+  "phone": "07700 900138",
+  "address": "36 Orchard View, Thornby Vale, TV5 1NE",
+  "address_changed_on": "2026-12-09"
+ },
+ "bank": {
+  "name": "Tomasz and Ewa Zielony",
+  "last4": "5084"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

@@ -1,0 +1,94 @@
+{
+ "format": 1,
+ "client": "FW2001",
+ "made_at": "2027-01-04T09:00",
+ "for": "Priya Nambiar",
+ "holders": [
+  "Priya Nambiar"
+ ],
+ "accounts": [
+  {
+   "account": "AC2001-1",
+   "product": "Stocks and Shares ISA",
+   "option": "Balanced",
+   "opened": "2023-05-16",
+   "units": "21000.0000",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "31374.00",
+   "cash": "0.00",
+   "total": "31374.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "31500.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-12-17",
+   "kind": "Withdrawal",
+   "account": "AC2001-1",
+   "amount": "-6000.00",
+   "request": "W021"
+  },
+  {
+   "day": "2026-12-17",
+   "kind": "Charge: same-day payment",
+   "account": "AC2001-1",
+   "amount": "-25.00",
+   "request": null
+  },
+  {
+   "day": "2026-05-15",
+   "kind": "Withdrawal",
+   "account": "AC2001-1",
+   "amount": "-800.00",
+   "request": "W001"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W021",
+   "account": "AC2001-1",
+   "asked": "6000.00",
+   "asked_on": "2026-12-17",
+   "same_day": true,
+   "step": "Paid",
+   "aim": "2026-12-22",
+   "paid_on": "2026-12-17",
+   "paid": "6000.00",
+   "tax": null,
+   "late": false
+  },
+  {
+   "number": "W001",
+   "account": "AC2001-1",
+   "asked": "800.00",
+   "asked_on": "2026-05-13",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-05-18",
+   "paid_on": "2026-05-15",
+   "paid": "800.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "priya.nambiar@mail.example",
+  "phone": "07700 900135",
+  "address": "21 Larkfield Row, Fernbridge, FB3 2QA",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Priya Nambiar",
+  "last4": "1327"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

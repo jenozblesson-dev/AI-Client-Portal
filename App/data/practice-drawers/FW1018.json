@@ -1,0 +1,68 @@
+{
+ "format": 1,
+ "client": "FW1018",
+ "made_at": "2027-01-04T09:00",
+ "for": "Nadia Fairclough",
+ "holders": [
+  "Nadia Fairclough",
+  "Tom Fairclough"
+ ],
+ "accounts": [
+  {
+   "account": "AC1018-1",
+   "product": "Investment Account",
+   "option": "Balanced",
+   "opened": "2024-07-19",
+   "units": "80000.0000",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "119520.00",
+   "cash": "3100.00",
+   "total": "122620.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "123100.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-11-09",
+   "kind": "Withdrawal",
+   "account": "AC1018-1",
+   "amount": "-8900.00",
+   "request": "W011"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W011",
+   "account": "AC1018-1",
+   "asked": "12000.00",
+   "asked_on": "2026-11-02",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-11-09",
+   "paid_on": "2026-11-09",
+   "paid": "8900.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "nadia.fairclough@mail.example",
+  "phone": "07700 900118",
+  "address": "87 Weavers Lane, Stonewick, SV2 6HB",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Nadia and Tom Fairclough",
+  "last4": "6704"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

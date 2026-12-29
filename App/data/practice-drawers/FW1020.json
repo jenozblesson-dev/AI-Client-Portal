@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "client": "FW1020",
+ "made_at": "2027-01-04T09:00",
+ "for": "Samir Haddadin",
+ "holders": [
+  "Samir Haddadin",
+  "Leila Haddadin"
+ ],
+ "accounts": [
+  {
+   "account": "AC1020-1",
+   "product": "Investment Account",
+   "option": "Steady",
+   "opened": "2026-06-09",
+   "units": "216666.6667",
+   "price": "1.2024",
+   "price_day": "2027-01-04",
+   "invested": "260520.00",
+   "cash": "0.00",
+   "total": "260520.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "260000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [],
+ "requests": [],
+ "contact": {
+  "email": "samir.haddadin@mail.example",
+  "phone": "07700 900120",
+  "address": "21 Sample Road, Beirut, Lebanon",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Samir and Leila Haddadin",
+  "last4": "2542"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

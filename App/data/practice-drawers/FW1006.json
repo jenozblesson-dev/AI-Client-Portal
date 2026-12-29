@@ -1,0 +1,67 @@
+{
+ "format": 1,
+ "client": "FW1006",
+ "made_at": "2027-01-04T09:00",
+ "for": "Viktor Dressen",
+ "holders": [
+  "Viktor Dressen"
+ ],
+ "accounts": [
+  {
+   "account": "AC1006-1",
+   "product": "Investment Account",
+   "option": "Steady",
+   "opened": "2025-09-02",
+   "units": "200000.0000",
+   "price": "1.2024",
+   "price_day": "2027-01-04",
+   "invested": "240480.00",
+   "cash": "0.00",
+   "total": "240480.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "240000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-08-18",
+   "kind": "Withdrawal",
+   "account": "AC1006-1",
+   "amount": "-7500.00",
+   "request": "W006"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W006",
+   "account": "AC1006-1",
+   "asked": "7500.00",
+   "asked_on": "2026-08-12",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-08-19",
+   "paid_on": "2026-08-18",
+   "paid": "7500.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "viktor.dressen@mail.example",
+  "phone": "07700 900106",
+  "address": "32 Beacon Hill, Fernbridge, FB3 2QA",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Viktor Dressen",
+  "last4": "9595"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

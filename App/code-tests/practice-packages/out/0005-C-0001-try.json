@@ -1,0 +1,25 @@
+{
+ "form": 1,
+ "tool": "crm",
+ "id": "C-0001",
+ "version": 1,
+ "step": "try",
+ "yes": true,
+ "result": "Tested",
+ "why": "",
+ "at": "2027-02-15T18:00:05",
+ "tests": {
+  "run": 300,
+  "passed": 300,
+  "failed": 0,
+  "failed_cases": [],
+  "skipped": 4,
+  "skipped_cases": [
+   "needs the AI model: 4 tests"
+  ],
+  "back": true,
+  "run_on": "2027-02-15",
+  "seconds": 80
+ },
+ "examples": {}
+}

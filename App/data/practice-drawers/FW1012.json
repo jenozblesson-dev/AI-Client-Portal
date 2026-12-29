@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "client": "FW1012",
+ "made_at": "2027-01-04T09:00",
+ "for": "Thiri Aung Win",
+ "holders": [
+  "Thiri Aung Win"
+ ],
+ "accounts": [
+  {
+   "account": "AC1012-1",
+   "product": "Investment Account",
+   "option": "Balanced",
+   "opened": "2026-01-12",
+   "units": "50000.0000",
+   "price": "1.4940",
+   "price_day": "2027-01-04",
+   "invested": "74700.00",
+   "cash": "0.00",
+   "total": "74700.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "75000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [],
+ "requests": [],
+ "contact": {
+  "email": "thiri.aung.win@mail.example",
+  "phone": "07700 900112",
+  "address": "14 Sample Road, Yangon, Myanmar",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Thiri Aung Win",
+  "last4": "7109"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

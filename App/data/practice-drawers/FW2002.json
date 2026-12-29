@@ -1,0 +1,78 @@
+{
+ "format": 1,
+ "client": "FW2002",
+ "made_at": "2027-01-04T09:00",
+ "for": "Leonard Ashcombe",
+ "holders": [
+  "Leonard Ashcombe"
+ ],
+ "accounts": [
+  {
+   "account": "AC2002-1",
+   "product": "Personal Pension",
+   "option": "Steady",
+   "opened": "2017-02-08",
+   "units": "73333.3333",
+   "price": "1.2024",
+   "price_day": "2027-01-04",
+   "invested": "88176.00",
+   "cash": "0.00",
+   "total": "88176.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "88000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-12-01",
+   "kind": "Charge: paper statements",
+   "account": "AC2002-1",
+   "amount": "-10.00",
+   "request": null
+  },
+  {
+   "day": "2026-09-21",
+   "kind": "Withdrawal",
+   "account": "AC2002-1",
+   "amount": "-1500.00",
+   "request": "W007"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W007",
+   "account": "AC2002-1",
+   "asked": "1500.00",
+   "asked_on": "2026-09-08",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-09-22",
+   "paid_on": "2026-09-21",
+   "paid": "1500.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "leonard.ashcombe@mail.example",
+  "phone": "07700 900136",
+  "address": "26 Tanner Street, Stonewick, SV2 6HB",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Leonard Ashcombe",
+  "last4": "9246"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": {
+  "old_enough": true,
+  "can_take_from": "2011-09-27",
+  "first_money_taken_on": "2026-09-21"
+ },
+ "checking": []
+}

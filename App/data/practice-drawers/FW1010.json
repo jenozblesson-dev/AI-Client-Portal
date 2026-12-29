@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "client": "FW1010",
+ "made_at": "2027-01-04T09:00",
+ "for": "Lucien Vautrin",
+ "holders": [
+  "Lucien Vautrin"
+ ],
+ "accounts": [
+  {
+   "account": "AC1010-1",
+   "product": "Investment Account",
+   "option": "Steady",
+   "opened": "2026-03-17",
+   "units": "350000.0000",
+   "price": "1.2024",
+   "price_day": "2027-01-04",
+   "invested": "420840.00",
+   "cash": "0.00",
+   "total": "420840.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "420000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [],
+ "requests": [
+  {
+   "number": "W014",
+   "account": "AC1010-1",
+   "asked": "15000.00",
+   "asked_on": "2026-12-01",
+   "same_day": false,
+   "step": "Being checked",
+   "aim": "2026-12-08",
+   "paid_on": null,
+   "paid": null,
+   "tax": null,
+   "late": true
+  }
+ ],
+ "contact": {
+  "email": "lucien.vautrin@mail.example",
+  "phone": "07700 900110",
+  "address": "12 Sample Road, Lyon, France",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Lucien Vautrin",
+  "last4": "1271"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}

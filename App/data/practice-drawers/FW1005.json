@@ -1,0 +1,67 @@
+{
+ "format": 1,
+ "client": "FW1005",
+ "made_at": "2027-01-04T09:00",
+ "for": "Jessica Marlowe",
+ "holders": [
+  "Jessica Marlowe"
+ ],
+ "accounts": [
+  {
+   "account": "AC1005-1",
+   "product": "Stocks and Shares ISA",
+   "option": "Growth",
+   "opened": "2025-05-20",
+   "units": "9000.0000",
+   "price": "2.0140",
+   "price_day": "2027-01-04",
+   "invested": "18126.00",
+   "cash": "0.00",
+   "total": "18126.00",
+   "values": [
+    {
+     "day": "2026-12-31",
+     "total": "18000.00"
+    }
+   ]
+  }
+ ],
+ "movements": [
+  {
+   "day": "2026-12-04",
+   "kind": "Withdrawal",
+   "account": "AC1005-1",
+   "amount": "-4000.00",
+   "request": "W012"
+  }
+ ],
+ "requests": [
+  {
+   "number": "W012",
+   "account": "AC1005-1",
+   "asked": "4000.00",
+   "asked_on": "2026-11-23",
+   "same_day": false,
+   "step": "Paid",
+   "aim": "2026-11-26",
+   "paid_on": "2026-12-04",
+   "paid": "4000.00",
+   "tax": null,
+   "late": false
+  }
+ ],
+ "contact": {
+  "email": "jessica.marlowe@mail.example",
+  "phone": "07700 900105",
+  "address": "27 Station Parade, Oakenford, OQ7 9LD",
+  "address_changed_on": null
+ },
+ "bank": {
+  "name": "Jessica Marlowe",
+  "last4": "1676"
+ },
+ "messages": [],
+ "papers_needed": [],
+ "pension": null,
+ "checking": []
+}
