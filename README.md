@@ -77,7 +77,7 @@ All five run together on my laptop. This download runs on its own, and practice 
 | [Policy admin](https://github.com/jenozblesson-dev/AI-Policy-Admin) | Keeps the accounts, withdrawals and charges, and the money laundering reviews |
 | [Payments](https://github.com/jenozblesson-dev/AI-Payments) | Matches money that arrives, and sends money out |
 | [Complaints agent](https://github.com/jenozblesson-dev/AI-Complaints-Agent) | Logs complaints, tracks deadlines and prepares the reply |
-| [UK AML language model](https://github.com/jenozblesson-dev/AI-uk-aml) | A small language model about UK money laundering rules, trained from scratch. A separate project |
+| [UK AML language model](https://github.com/jenozblesson-dev/AI-UK-AML) | A small language model about UK money laundering rules, trained from scratch. A separate project |
 
 ## Run it on your own computer
 
